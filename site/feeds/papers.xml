@@ -4,7 +4,63 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-11-24T11:36:06Z</updated>
+  <updated>2026-11-25T10:25:48Z</updated>
+  <entry>
+    <id>arxiv:2611.32908</id>
+    <title>KuroANN: Avoiding Unnecessary SSD Reads in High-Recall Filtered Vector Search</title>
+    <link href="https://arxiv.org/abs/2611.32908"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; We present KuroANN, a new on-SSD filtered vector search system for partition indexes.&lt;/p&gt;&lt;p&gt;We present KuroANN, a new on-SSD filtered vector search system for partition indexes. Existing solutions assign the same number of SSD reads to all queries within a given selectivity range, wasting I/O for many queries. KuroANN instead assigns each query's SSD reads based on the number of vectors that pass its filter, called its match count.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This significantly avoids unnecessary SSD reads and filtering work, improving throughput and latency at high recall.&lt;/li&gt;&lt;li&gt;Experimental results show that KuroANN outperforms PipeANN-Filter and Faiss by up to 34.5x and 9.10x, respectively.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; PubMed&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2611.32203</id>
+    <title>OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval</title>
+    <link href="https://arxiv.org/abs/2611.32203"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Multimodal retrieval must match dense pages, fine-grained entities, ordered video, and agent tools and memory.&lt;/p&gt;&lt;p&gt;Multimodal retrieval must match dense pages, fine-grained entities, ordered video, and agent tools and memory. Single-vector embeddings lose local evidence, cross-encoders reread every recalled item online, and uncompressed late interaction is too large to serve. We present OmniEVIE, a 4.5B multi-vector embedding model covering text, images, visual documents, video, and tools with one compressed index and a three-stage retriever.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present OmniEVIE, a 4.5B multi-vector embedding model covering text, images, visual documents, video, and tools with one compressed index and a three-stage retriever.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2611.31682</id>
+    <title>LimoBench: How Street Smart Are Large Language Models?</title>
+    <link href="https://arxiv.org/abs/2611.31682"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Large language models (LLMs) have transformed how humans interact with information, enabling natural-language interfaces across various domains.&lt;/p&gt;&lt;p&gt;Large language models (LLMs) have transformed how humans interact with information, enabling natural-language interfaces across various domains. They are increasingly deployed for geospatial applications including map-based question answering, location-based services, and natural-language interfaces to spatial databases. But are LLMs truly location-aware, able to reliably interpret and precisely answer location queries involving real-world coordinates, points of interest (POIs), and geospatial distances?&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To answer this concretely, we present LimoBench, a street-level benchmark of 82 natural-language location queries over seven canonical spatial operations: geocoding, reverse geocoding, routing, directionality, range search, $k$-nearest-neighbor search, and…&lt;/li&gt;&lt;li&gt;We find that ungrounded models mostly achieve single-digit accuracy (3.1% for GPT-6 Luna) across different spatial operations.&lt;/li&gt;&lt;li&gt;We release the benchmark, Limo toolset, and evaluation code to encourage the community to evaluate their own location-aware LLM approaches.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2611.31579</id>
+    <title>Provably Near-Optimal PQ in the Extended Zador Model</title>
+    <link href="https://arxiv.org/abs/2611.31579"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; This paper investigates Product Quantization (PQ) Optimization with Gaussian data.&lt;/p&gt;&lt;p&gt;This paper investigates Product Quantization (PQ) Optimization with Gaussian data. It offers three key contributions (i) a proof that SVD is the optimal preconditioning rotation for PQ; (ii) a new Extended Zador (EZ) estimator of the $k$-means quantization cost that is accurate in low bit rates and low dimensions; and (iii) a novel segmentation algorithm based on 1-d bin packing of global bit allocations. The result is a simple algorithm (EZPQ) with strong approximation guarantees.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;It offers three key contributions (i) a proof that SVD is the optimal preconditioning rotation for PQ; (ii) a new Extended Zador (EZ) estimator of the $k$-means quantization cost that is accurate in low bit rates and low dimensions; and (iii) a novel…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; LAION, HotpotQA, Embedding, Results We, VIBE, VQ-bench&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2611.31442</id>
+    <title>Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study</title>
+    <link href="https://arxiv.org/abs/2611.31442"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Dense-embedding retrievers can fail adversarially: when a query is answered by a document A and reversed by a near-copy B that differs from A by a small meaning-changing edit (a "trap"), raw cosine over E5-Large-v2…&lt;/p&gt;&lt;p&gt;Dense-embedding retrievers can fail adversarially: when a query is answered by a document A and reversed by a near-copy B that differs from A by a small meaning-changing edit (a "trap"), raw cosine over E5-Large-v2 places B in the top-10 for 82-100% of queries at a pool of 5,000. We study two things. First, a small learned projection W: R^1024 -&amp;gt; R^d (d in {11, 32}), trained by a deterministic recipe on a declared set of cases, that suppresses the trap: for the declared cases, HN@10 = 0.0000 (no trap in the top-10) in all twelve (domain, pool-size) settings across four independent domains (legal, medical, patent, financial) and pools up to 100,000, while the correct paraphrase is retained for 93-99% of cases, under exact nearest-neighbour search.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;First, a small learned projection W: R^1024 -&amp;gt; R^d (d in {11, 32}), trained by a deterministic recipe on a declared set of cases, that suppresses the trap: for the declared cases, HN@10 = 0.0000 (no trap in the top-10) in all twelve (domain, pool-size)…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; PubMed, Every&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7238739455</id>
+    <title>Deanonymization With LLM</title>
+    <link href="https://doi.org/10.5281/zenodo.24466956"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; This document presents a Proof of Concept (PoC) for an LLM-assisted deanonymization system that combines persona fingerprinting, vector similarity search, and forensic linguistic analysis.&lt;/p&gt;&lt;p&gt;This document presents a Proof of Concept (PoC) for an LLM-assisted deanonymization system that combines persona fingerprinting, vector similarity search, and forensic linguistic analysis. It evaluates six model combinations across same-topic and different-topic scenarios to assess authorship attribution and generate structured, evidence-based forensic reports.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;It evaluates six model combinations across same-topic and different-topic scenarios to assess authorship attribution and generate structured, evidence-based forensic reports.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7238865394</id>
+    <title>Low-Latency Document Chunking and Retrieval-Augmented Generation Pipelines Using Standalone Semantic Text Splitters</title>
+    <link href="https://doi.org/10.6084/m9.figshare.35086825"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Figshare&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Retrieval-Augmented Generation (RAG) systems rely heavily on document segmentation strategies to preserve contextual coherence while minimizing token overhead during inference.&lt;/p&gt;&lt;p&gt;Retrieval-Augmented Generation (RAG) systems rely heavily on document segmentation strategies to preserve contextual coherence while minimizing token overhead during inference. Conventional fixed-size character chunking frequently splits logical paragraphs and tables mid-thought, degrading retrieval recall and increasing hallucination rates in question-answering workflows. This study evaluates a modular document ingestion pipeline built with standalone semantic text splitters and lightweight vector indexing for multi-page PDF corpora.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Experiments conducted across 800 technical and financial documents show that boundary-aware recursive and semantic splitting improves top-3 context retrieval recall by 18.7% and reduces average prompt token consumption by 22% compared to uniform…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2611.29252</id>
+    <title>Zarc: Exact Nearest Neighbors over a Billion Vectors in Seconds</title>
+    <link href="https://arxiv.org/abs/2611.29252"/>
+    <updated>2026-11-25T10:25:20Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Exact k-nearest-neighbor vector search lies on the critical path of machine learning systems, from sparse attention in the latest large language models (LLMs) to long-context memories and training-data deduplication.&lt;/p&gt;&lt;p&gt;Exact k-nearest-neighbor vector search lies on the critical path of machine learning systems, from sparse attention in the latest large language models (LLMs) to long-context memories and training-data deduplication. Exhaustive GPU search scans the whole dataset for every query, while approximate indexes return inexact neighbors. Recent methods skip almost every vector with a cheap half-precision proof that it lies too far away, but only on one GPU that holds the whole dataset.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Exhaustive GPU search scans the whole dataset for every query, while approximate indexes return inexact neighbors.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ImageNet, Every&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2611.29399</id>
     <title>SJG: A Skyline Joint Graph for Multi-Component Approximate Nearest Neighbor Search</title>
@@ -368,61 +424,5 @@
     <link href="https://arxiv.org/abs/2611.11031"/>
     <updated>2026-11-10T08:48:52Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; E-commerce catalogs increasingly live in lakehouse tables: Apache Iceberg metadata over Parquet files in object storage.&lt;/p&gt;&lt;p&gt;E-commerce catalogs increasingly live in lakehouse tables: Apache Iceberg metadata over Parquet files in object storage. Product search, however, still runs on copies of that catalog, in a lexical engine and a vector database, each with its own ingestion pipeline, schema, staleness window and bill. We show that search applications can be hosted directly on the data lake, with the lakehouse table as the single system of record.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We show that search applications can be hosted directly on the data lake, with the lakehouse table as the single system of record.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Amazon ESCI&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.09040</id>
-    <title>MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering</title>
-    <link href="https://arxiv.org/abs/2611.09040"/>
-    <updated>2026-11-09T08:38:52Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Multi-vector retrieval represents each query and document as a set of embeddings and scores relevance via fine-grained set-to-set interactions such as MaxSim (Chamfer similarity).&lt;/p&gt;&lt;p&gt;Multi-vector retrieval represents each query and document as a set of embeddings and scores relevance via fine-grained set-to-set interactions such as MaxSim (Chamfer similarity). This expressiveness improves retrieval quality over single-vector representations, but makes search substantially more expensive. Existing systems address this challenge primarily through proxy representations or filter-and-rerank pipelines that reduce candidate generation to single-vector search.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This expressiveness improves retrieval quality over single-vector representations, but makes search substantially more expensive.&lt;/li&gt;&lt;li&gt;We introduce MV-IVF, an inverted-file index for multi-vector retrieval built on MV-Lloyd, a new Lloyd-style algorithm for clustering point clouds under a Chamfer objective.&lt;/li&gt;&lt;li&gt;At query time, MV-IVF performs best-first beam search over the tree to identify promising leaf clusters, then scores the documents in those leaves.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; LoTTE, MS MARCO&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7225462935</id>
-    <title>Mitigating Hallucinations in Large Language Models Using Retrieval-Augmented Generation and Knowledge Graphs: A Review</title>
-    <link href="https://doi.org/10.5281/zenodo.24037456"/>
-    <updated>2026-11-09T08:38:52Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Large Language Models (LLMs) can produce fluent but factually incorrect statements, known as hallucinations, which limits their reliability in healthcare, law, education and other critical domains.&lt;/p&gt;&lt;p&gt;Large Language Models (LLMs) can produce fluent but factually incorrect statements, known as hallucinations, which limits their reliability in healthcare, law, education and other critical domains. This paper reviews methods that reduce hallucination by grounding generation in external knowledge. Retrieval-Augmented Generation (RAG) retrieves relevant passages at query time and conditions the model on them, while Knowledge Graphs (KGs) provide structured, verifiable facts and explicit relations that support multi-hop reasoning.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This paper reviews methods that reduce hallucination by grounding generation in external knowledge.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.07579</id>
-    <title>Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases</title>
-    <link href="https://arxiv.org/abs/2611.07579"/>
-    <updated>2026-11-06T08:28:27Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Vector search runs as an operator in database systems, where a missed neighbor can make a filter, join, or aggregate wrong, yet approximate nearest neighbor (ANN) indexes are tuned only for an average recall target.&lt;/p&gt;&lt;p&gt;Vector search runs as an operator in database systems, where a missed neighbor can make a filter, join, or aggregate wrong, yet approximate nearest neighbor (ANN) indexes are tuned only for an average recall target. In our measurements, indexes tuned to an average recall of 0.99 left 5-19% of in-distribution queries and, tuned without a query log, up to 99.6% of real out-of-distribution queries below this target, and the misses grew under updates. We present PQR-Search, a k-ANN search method that guarantees $\Pr[\mathrm{Recall}(q)&amp;lt;τ]\leδ$ for every query.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present PQR-Search, a k-ANN search method that guarantees $\Pr[\mathrm{Recall}(q)&amp;lt;τ]\leδ$ for every query.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; On 20&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.08306</id>
-    <title>GINGER: Spicing Up Graph-Based Vector Search</title>
-    <link href="https://arxiv.org/abs/2611.08306"/>
-    <updated>2026-11-06T08:28:27Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; We present \textsc{Ginger}, a state-of-the-art open-source C++ library for graph-based approximate nearest neighbor search (ANNS).&lt;/p&gt;&lt;p&gt;We present \textsc{Ginger}, a state-of-the-art open-source C++ library for graph-based approximate nearest neighbor search (ANNS). We developed \textsc{Ginger} at Google to push the speed and memory efficiency of graph search on large and high-dimensional embedding datasets. \textsc{Ginger} surpasses existing ANNS libraries with regards to query throughput and indexing time while matching the memory footprint of the most space-efficient competitors. \textsc{Ginger} builds upon recent advances in proximity graph construction (PiPNN) and vector quantization (TurboQuant). We introduce Nested TurboQuant (NTQ), a two-level quantizer which supports low precision graph navigation and high precision reranking in a single code.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We developed \textsc{Ginger} at Google to push the speed and memory efficiency of graph search on large and high-dimensional embedding datasets. \textsc{Ginger} surpasses existing ANNS libraries with regards to query throughput and indexing time while…&lt;/li&gt;&lt;li&gt;We introduce Nested TurboQuant (NTQ), a two-level quantizer which supports low precision graph navigation and high precision reranking in a single code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ANNS&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.07603</id>
-    <title>Sharp Limits of Graph-Based Nearest Neighbor Search on the Sphere</title>
-    <link href="https://arxiv.org/abs/2611.07603"/>
-    <updated>2026-11-06T08:28:27Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; We study the degree needed for greedy graph search to find the exact nearest neighbor from every starting point on graphs of $n$ independent data points on the unit sphere in $\mathbb R^d$.&lt;/p&gt;&lt;p&gt;We study the degree needed for greedy graph search to find the exact nearest neighbor from every starting point on graphs of $n$ independent data points on the unit sphere in $\mathbb R^d$. For uniform data, we determine an explicit sublinear degree threshold when $d$ is proportional to $\log n$, and the threshold $2^{d/2+o(d)}$ in the dense regime $\sqrt{\log n}\ll d\ll\log n$. Above these thresholds by fixed exponent gaps, the nearest-neighbor graph succeeds from every entry for most uniform queries with high probability, with evaluation cost on the same exponential scale as its degree.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;For uniform data, we determine an explicit sublinear degree threshold when $d$ is proportional to $\log n$, and the threshold $2^{d/2+o(d)}$ in the dense regime $\sqrt{\log n}\ll d\ll\log n$.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.07971</id>
-    <title>ArcadeDB in Python: An In-Process Multi-Model Database</title>
-    <link href="https://arxiv.org/abs/2611.07971"/>
-    <updated>2026-11-06T08:28:27Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[NR] Proceedings of the 25th Python in Science Conference (SciPy 2026)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Some Python workflows need transactional reads and writes over documents, traversals over a graph, and similarity search over vector embeddings.&lt;/p&gt;&lt;p&gt;Some Python workflows need transactional reads and writes over documents, traversals over a graph, and similarity search over vector embeddings. In practice these are split across separate systems (a document store, a graph engine, and a vector index), and the data is copied between them and kept consistent by application code. ArcadeDB is an open-source multi-model database engine, written in Java, that supports all three access patterns and can be embedded in a host process.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present arcadedb-embedded, a Python package that runs ArcadeDB inside the Python process via JPype, using a Java Runtime Environment bundled in the wheel.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; We&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7225142722</id>
-    <title>A Local-First AI/ML Intelligence Layer for Retrieval-Augmented Generation in a Spring Boot Application</title>
-    <link href="https://doi.org/10.5281/zenodo.23908287"/>
-    <updated>2026-11-06T08:28:27Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Large language models (LLMs) exhibit strong generative capability but suffer from hallucination, stale knowledge, and an inability to cite sources.&lt;/p&gt;&lt;p&gt;Large language models (LLMs) exhibit strong generative capability but suffer from hallucination, stale knowledge, and an inability to cite sources. Retrieval-Augmented Generation (RAG) mitigates these weaknesses by grounding responses in externally retrieved documents. This paper presents the design and implementation of an AI/ML intelligence layer that integrates RAG into an existing Spring Boot / Kotlin application with minimal new infrastructure.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We describe the layered architecture, the ingestion and query pipelines, the data model, tenant-scoped security, and deployment topology, and we discuss the scalability and quality trade-offs of the local-first approach.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7225198895</id>
-    <title>Automated Resume Screening System</title>
-    <link href="https://doi.org/10.5281/zenodo.23906476"/>
-    <updated>2026-11-06T08:28:27Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; - Many automated applicant-screening tools depend on word overlap, so they cannot see that two differently phrased resumes may describe the same expertise, and they return scores that neither recruiters nor candidates…&lt;/p&gt;&lt;p&gt;- Many automated applicant-screening tools depend on word overlap, so they cannot see that two differently phrased resumes may describe the same expertise, and they return scores that neither recruiters nor candidates are able to examine. This paper presents an open-source, explainable hybrid framework for resume screening that runs on ordinary CPUs. Uploaded PDF, DOCX or plain-text files are cleaned and parsed, extracted skills are converted to standard labels, and a lightweight sentence encoder places the resume and the job posting in one shared 384-dimensional vector space.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This paper presents an open-source, explainable hybrid framework for resume screening that runs on ordinary CPUs.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
