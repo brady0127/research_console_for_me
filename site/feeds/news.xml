@@ -4,7 +4,14 @@
   <title>Research Console - Briefings</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/news.xml"/>
-  <updated>2026-11-26T10:00:24Z</updated>
+  <updated>2026-11-29T09:22:45Z</updated>
+  <entry>
+    <id>news:2026-11-29</id>
+    <title>Research community digest, 2026-11-26 to 2026-11-29</title>
+    <link href="https://brady0127.github.io/research_console_for_me/#/news/2026-11-29"/>
+    <updated>2026-11-29T09:22:40Z</updated>
+    <content type="html">&lt;p&gt;18 items from 5 sources, grouped by category and ranked by source weight, recency and your interest keywords.&lt;/p&gt;&lt;h3&gt;Community &amp;amp; Policy&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Weekend reads: Hallucinated references may be a thing of the past; ADA opens EIC applications after boycott; Report on retractions re-released after corrections (Retraction Watch)&lt;/li&gt;&lt;li&gt;‘Shameless cheating’: Near-identical version of handwriting essay published years later (Retraction Watch)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Science News&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Why the incoming US Congress should ban the development of self-improving AI (Nature)&lt;/li&gt;&lt;li&gt;The haunting loveliness of boglands: Books in brief (Nature)&lt;/li&gt;&lt;li&gt;Brain area’s mysterious role in speech decoded at last (Nature)&lt;/li&gt;&lt;li&gt;Life-saving cancer drug pumped out by a plant (Nature)&lt;/li&gt;&lt;li&gt;Audio long read: The world’s most precious brain samples — and what they teach us about being human (Nature)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;AI &amp;amp; Data Science&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;This ER Doctor Became a Hospital’s First Clinical AI Engineer (IEEE Spectrum (AI))&lt;/li&gt;&lt;li&gt;Poetry for Engineers: Prompt Engineering for Odysseus (IEEE Spectrum (AI))&lt;/li&gt;&lt;li&gt;Generating proteins with complex functions (Nature Machine Intelligence)&lt;/li&gt;&lt;li&gt;Exploring nonlinear body oscillations for natural quadruped gaits (Nature Machine Intelligence)&lt;/li&gt;&lt;li&gt;A long-context generative foundation model for versatile RNA design (Nature Machine Intelligence)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Industry Labs&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon (Hugging Face)&lt;/li&gt;&lt;li&gt;Taking Trainium3 to the Track: Generating Videos with LTX-2.5 (Hugging Face)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>news:2026-11-26</id>
     <title>Research community digest, 2026-11-23 to 2026-11-26</title>
