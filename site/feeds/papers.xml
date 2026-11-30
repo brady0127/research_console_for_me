@@ -4,7 +4,28 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-11-29T09:22:40Z</updated>
+  <updated>2026-11-30T10:33:38Z</updated>
+  <entry>
+    <id>arxiv:2611.36963</id>
+    <title>SURF: Substring Filtered Approximate Nearest Neighbor Search</title>
+    <link href="https://arxiv.org/abs/2611.36963"/>
+    <updated>2026-11-30T10:31:50Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Given a collection of objects ${O}$ with high-dimensional vectors and associated strings, such as product images and their textual descriptions, filtered approximate nearest neighbor (ANN) search retrieves vectors…&lt;/p&gt;&lt;p&gt;Given a collection of objects ${O}$ with high-dimensional vectors and associated strings, such as product images and their textual descriptions, filtered approximate nearest neighbor (ANN) search retrieves vectors similar to a query vector $q$ while satisfying a user-specified predicate. We study substring filtered ANN search, where eligible objects are those whose string attributes contain a query string as a substring. Existing methods are sensitive to query selectivity: they either enumerate large qualifying sets or traverse many non-qualifying objects, incurring redundant distance computations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We propose SURF, an index featuring a provably minimal suffix automaton that confines graph traversal to objects satisfying the substring predicate.&lt;/li&gt;&lt;li&gt;To further reduce its index cost, we develop ComSURF, which introduces path and ancestor compression and optimally combines them through a dynamic programming algorithm.&lt;/li&gt;&lt;li&gt;We also extend our approach to support SQL LIKE predicate queries with two wildcards.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7240546522</id>
+    <title>SCIENCE BFSP CoS | WP10 | D10.2 A fine tuned LLM to be deposited on HuggingFace/Zenodo</title>
+    <link href="https://doi.org/10.5281/zenodo.24638744"/>
+    <updated>2026-11-30T10:31:50Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; The scientific literature on biodiversity is growing faster than practitioners can manually review.&lt;/p&gt;&lt;p&gt;The scientific literature on biodiversity is growing faster than practitioners can manually review. Taxonomic treatments, ecological observations, and species descriptions are distributed across millions of records in MEDLINE, Plazi, and PubMed Central (PMC), all available via Biodiversity PMC, the One Health Library, supported by the SIB Literature Services (SIBiLS). SIBiLS is supported by a powerful search interface, powered with keyword search and Question-Answering.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Taxonomic treatments, ecological observations, and species descriptions are distributed across millions of records in MEDLINE, Plazi, and PubMed Central (PMC), all available via Biodiversity PMC, the One Health Library, supported by the SIB Literature…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; PubMed, BioASQ&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7240531496</id>
+    <title>Security Controls for Regulated SaaS: The Strictest Rule Wins</title>
+    <link href="https://doi.org/10.5281/zenodo.24636027"/>
+    <updated>2026-11-30T10:31:50Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Encryption decides whether breach notice is owed.&lt;/p&gt;&lt;p&gt;Encryption decides whether breach notice is owed. Access logs decide whether you can say what was taken. What HIPAA, PCI DSS and GLBA require of both.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The first decides whether notice is owed, and the second decides whether the company can say what was taken.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2611.34366</id>
     <title>ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation</title>
@@ -403,26 +424,5 @@
     <link href="https://arxiv.org/abs/2611.12539"/>
     <updated>2026-11-10T08:48:52Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[T1] SIGMOD 2027&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Approximate nearest neighbor search (ANNS) over high-dimensional vectors is a core primitive in modern retrieval systems.&lt;/p&gt;&lt;p&gt;Approximate nearest neighbor search (ANNS) over high-dimensional vectors is a core primitive in modern retrieval systems. In practice, objects are often also associated with labels (e.g., attributes or keywords), and retrieval must combine vector similarity with explicit label-based filtering, giving rise to label-filtered ANNS. This task is challenging because label filtering and ANNS favor very different index structures, selective filters fragment the admissible search space, and updates complicate index maintenance.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To address these challenges, we propose DYLAN, a dynamic composite index for label-filtered ANNS supporting containment, overlap, and their conjunctions and disjunctions.&lt;/li&gt;&lt;li&gt;Extensive experiments with real data show that DYLAN consistently improves query throughput at comparable recall, by up to two orders of magnitude on challenging label-rich datasets, while retaining competitive memory, construction, and update costs.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Yelp, ANNS, On, YTB-Video, For, LAION1M&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.12426</id>
-    <title>dNaViT: Discrete Codes are General-Purpose Visual Representations</title>
-    <link href="https://arxiv.org/abs/2611.12426"/>
-    <updated>2026-11-10T08:48:52Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Discrete autoregressive modeling, notably through next-token prediction, has become a cornerstone of modern language models.&lt;/p&gt;&lt;p&gt;Discrete autoregressive modeling, notably through next-token prediction, has become a cornerstone of modern language models. Extending this paradigm to vision allows visual and language models to converge on a unified framework, thereby fostering shared methodology and infrastructure. This work investigates a central question: how far can a finite discrete vocabulary go in representing the richness of the visual world?&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present dNaViT, a Discrete Native-resolution Vision Transformer that produces discrete visual primitives analogous to language tokens.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ImageNet&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.11717</id>
-    <title>Autonomous Continual Learning and Knowledge Transfer via Cortex-Inspired Neural Assemblies</title>
-    <link href="https://arxiv.org/abs/2611.11717"/>
-    <updated>2026-11-10T08:48:52Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Unlike the brain, artificial neural networks (ANNs) suffer from "catastrophic forgetting": complete overwriting of solutions when re-training on new functions ("concept shift") or on a disjoint domain of the current…&lt;/p&gt;&lt;p&gt;Unlike the brain, artificial neural networks (ANNs) suffer from "catastrophic forgetting": complete overwriting of solutions when re-training on new functions ("concept shift") or on a disjoint domain of the current function ("domain shift"). ANNs require each batch of data to be roughly representative of the complete distribution, a typically expensive and impractical requirement. In this paper, we introduce Functional Task Networks (FTNs), a method of continual learning and knowledge transfer modeled after several properties of the mammalian neocortex.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;In this paper, we introduce Functional Task Networks (FTNs), a method of continual learning and knowledge transfer modeled after several properties of the mammalian neocortex.&lt;/li&gt;&lt;li&gt;We show experimentally that under correlated concept shift, support-set mask reconfiguration is necessary even for retention.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; MNIST&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.11197</id>
-    <title>Dhara: Evidence-Oriented Retrieval for Indian Knowledge Systems</title>
-    <link href="https://arxiv.org/abs/2611.11197"/>
-    <updated>2026-11-10T08:48:52Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Relevant evidence in Indian Knowledge Systems (IKS) collections may be distributed across passages in different parts of a work, including verses, translations, and commentaries.&lt;/p&gt;&lt;p&gt;Relevant evidence in Indian Knowledge Systems (IKS) collections may be distributed across passages in different parts of a work, including verses, translations, and commentaries. Locating it requires matching natural-language questions and partially remembered verse fragments to source passages. We present Dhara, a retrieval engine combining hybrid search, chapter- and book-level Entity Notes (EN), Fuzzy Verse Retrieval (FVR), and neural reranking.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present Dhara, a retrieval engine combining hybrid search, chapter- and book-level Entity Notes (EN), Fuzzy Verse Retrieval (FVR), and neural reranking.&lt;/li&gt;&lt;li&gt;Adding EN to a direct branch with a matched candidate count improves nDCG@10 in all twelve categories with Qwen and ten with BGE; the combined ranking is capped at the same candidate count.&lt;/li&gt;&lt;li&gt;Qwen improves nDCG@10, Precision@5, and MRR@20 over BGE in every category, at approximately 6.72 times the overall estimated serial computation time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
