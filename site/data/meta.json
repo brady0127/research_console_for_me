@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:03:03Z",
+  "generated_at": "2026-12-03T00:02:27Z",
   "channels": {
     "email": false,
     "telegram": false,
@@ -10,32 +10,178 @@
     "model": "claude-opus-5-5"
   },
   "papers": {
-    "last_run": "2026-12-01T18:02:51Z",
+    "last_run": "2026-12-02T23:20:47Z",
     "new_count": 9,
     "tracks": [
       {
         "track_id": "anns-core",
         "fetched": 200,
-        "candidates": 6,
-        "selected": 6,
+        "candidates": 4,
+        "selected": 4,
         "errors": []
       },
       {
         "track_id": "vector-search-systems",
         "fetched": 200,
-        "candidates": 4,
-        "selected": 3,
+        "candidates": 5,
+        "selected": 5,
         "errors": []
       }
     ]
   },
   "news": {
-    "last_issue": "2026-11-29",
-    "last_time": "2026-11-29T09:22:40Z",
-    "next_due": "2026-12-02T09:22:40Z",
-    "cadence_days": 3
+    "last_issue": "2026-12-03",
+    "last_time": "2026-12-03T00:02:23Z",
+    "next_due": "2026-12-06T00:02:23Z",
+    "cadence_days": 3,
+    "sources": [
+      {
+        "id": "nature",
+        "name": "Nature",
+        "ok": true,
+        "count": 12,
+        "error": null
+      },
+      {
+        "id": "science-news",
+        "name": "Science News (AAAS)",
+        "ok": true,
+        "count": 10,
+        "error": null
+      },
+      {
+        "id": "quanta",
+        "name": "Quanta Magazine",
+        "ok": true,
+        "count": 2,
+        "error": null
+      },
+      {
+        "id": "nature-mi",
+        "name": "Nature Machine Intelligence",
+        "ok": true,
+        "count": 2,
+        "error": null
+      },
+      {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review (AI)",
+        "ok": true,
+        "count": 8,
+        "error": null
+      },
+      {
+        "id": "ieee-spectrum-ai",
+        "name": "IEEE Spectrum (AI)",
+        "ok": true,
+        "count": 2,
+        "error": null
+      },
+      {
+        "id": "sciencedaily-ai",
+        "name": "ScienceDaily (AI)",
+        "ok": true,
+        "count": 4,
+        "error": null
+      },
+      {
+        "id": "the-gradient",
+        "name": "The Gradient",
+        "ok": true,
+        "count": 0,
+        "error": null
+      },
+      {
+        "id": "google-research",
+        "name": "Google Research",
+        "ok": true,
+        "count": 1,
+        "error": null
+      },
+      {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "ok": true,
+        "count": 2,
+        "error": null
+      },
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "ok": true,
+        "count": 7,
+        "error": null
+      },
+      {
+        "id": "msr",
+        "name": "Microsoft Research",
+        "ok": true,
+        "count": 1,
+        "error": null
+      },
+      {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "ok": true,
+        "count": 8,
+        "error": null
+      },
+      {
+        "id": "bair",
+        "name": "Berkeley AI Research",
+        "ok": true,
+        "count": 1,
+        "error": null
+      },
+      {
+        "id": "sail",
+        "name": "Stanford AI Lab",
+        "ok": true,
+        "count": 0,
+        "error": null
+      },
+      {
+        "id": "mit-news-ai",
+        "name": "MIT News (AI)",
+        "ok": true,
+        "count": 4,
+        "error": null
+      },
+      {
+        "id": "retraction-watch",
+        "name": "Retraction Watch",
+        "ok": true,
+        "count": 4,
+        "error": null
+      },
+      {
+        "id": "nsf",
+        "name": "U.S. NSF News",
+        "ok": true,
+        "count": 1,
+        "error": null
+      }
+    ]
   },
   "runs": [
+    {
+      "time": "2026-12-03T00:02:27Z",
+      "engine": "heuristic",
+      "notifications": {
+        "papers": {},
+        "news": {}
+      },
+      "papers": {
+        "new": 9,
+        "errors": []
+      },
+      "news": {
+        "published": true,
+        "issue": "2026-12-03",
+        "items": 69,
+        "failed_sources": []
+      }
+    },
     {
       "time": "2026-12-01T18:03:03Z",
       "engine": "heuristic",
@@ -419,26 +565,6 @@
       "papers": {
         "new": 6,
         "errors": []
-      }
-    },
-    {
-      "time": "2026-11-02T08:14:48Z",
-      "engine": "heuristic",
-      "notifications": {
-        "papers": {},
-        "news": {}
-      },
-      "papers": {
-        "new": 7,
-        "errors": []
-      },
-      "news": {
-        "published": true,
-        "issue": "2026-11-02",
-        "items": 11,
-        "failed_sources": [
-          "Stanford AI Lab"
-        ]
       }
     }
   ]
