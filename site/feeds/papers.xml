@@ -4,7 +4,21 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-05T09:44:37Z</updated>
+  <updated>2026-12-06T09:26:22Z</updated>
+  <entry>
+    <id>openalex:W7242648786</id>
+    <title>Pre-registration: Fast, faithful, or both? BLAST services and embedding-based vector search for protein homology retrieval</title>
+    <link href="https://doi.org/10.5281/zenodo.24835493"/>
+    <updated>2026-12-06T09:26:18Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Pre-registration of a benchmark comparing BLAST web services (NCBI, EMBL-EBI, smarts.bio) with local BLAST+ and with embedding-based vector search.&lt;/p&gt;&lt;p&gt;Pre-registration of a benchmark comparing BLAST web services (NCBI, EMBL-EBI, smarts.bio) with local BLAST+ and with embedding-based vector search. The deposit fixes the hypotheses (H1–H3), decision rules, tolerances, harness code, query sets and seeded schedule before data collection begins. Pilot results and the SCOPe40 vector-anchor check are included.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The deposit fixes the hypotheses (H1–H3), decision rules, tolerances, harness code, query sets and seeded schedule before data collection begins.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7242614648</id>
+    <title>State-of-the-Art in Intelligent Document Processing, Layout Analysis, and Retrieval-Augmented Generation: A Literature Survey</title>
+    <link href="https://doi.org/10.5281/zenodo.24826464"/>
+    <updated>2026-12-06T09:26:18Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; This literature survey explores recent advancements in Intelligent Document Processing (IDP), document layout analysis, and Retrieval-Augmented Generation (RAG), focusing on their role in transforming unstructured and…&lt;/p&gt;&lt;p&gt;This literature survey explores recent advancements in Intelligent Document Processing (IDP), document layout analysis, and Retrieval-Augmented Generation (RAG), focusing on their role in transforming unstructured and semi-structured documents into meaningful, accessible, and contextually relevant information. It reviews key techniques in document understanding, information extraction, optical character recognition, semantic indexing, embedding-based retrieval, and context-aware language generation. The study examines how modern deep learning architectures, transformer-based models, and large language models contribute to improved document comprehension and information retrieval.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The study examines how modern deep learning architectures, transformer-based models, and large language models contribute to improved document comprehension and information retrieval.&lt;/li&gt;&lt;li&gt;Particular emphasis is placed on RAG frameworks that combine semantic search with generative models to produce contextually grounded responses, improve factual accuracy, and reduce hallucinations through source attribution.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.06162</id>
     <title>E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search</title>
@@ -410,19 +424,5 @@
     <link href="https://doi.org/10.5281/zenodo.24345719"/>
     <updated>2026-11-20T09:07:46Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Retrieval-Augmented Generation (RAG) systems often store document chunks in a vector index together with a copy of their access-control metadata.&lt;/p&gt;&lt;p&gt;Retrieval-Augmented Generation (RAG) systems often store document chunks in a vector index together with a copy of their access-control metadata. When a user's permission is revoked in the authoritative permission store, this indexed copy may remain stale, allowing the vector database to keep returning protected content. This paper measures the duration of this revocation window and separates two outcomes: unauthorized index retrieval, in which the vector database returns a protected chunk, and LLM-context exposure, in which that chunk reaches the context assembled for the language model.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Query-time and hybrid authorization blocked protected content at the first post-revocation probe (0 ms at probe resolution) even though the stale index kept returning it, while the no-worker control never achieved stable enforcement within the window.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.25691</id>
-    <title>Exploring Semantic Table Search in Data Lakes</title>
-    <link href="https://arxiv.org/abs/2611.25691"/>
-    <updated>2026-11-20T09:07:46Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Discovery of relevant datasets within data lakes remains a key challenge.&lt;/p&gt;&lt;p&gt;Discovery of relevant datasets within data lakes remains a key challenge. Union and join search are effective techniques for discovering data when augmenting an existing table. In exploratory search, instead, keyword search is commonly adopted to find a relatively small set of highly relevant tables matching some search terms.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;In this work, we propose \texttt{Thetis++}, which combines keyword and semantic table search to discover relevant tables that combine the semantic signal with the presence of exact keyword matches.&lt;/li&gt;&lt;li&gt;Furthermore, while indexes for keyword search are quite efficient, here we provide insights into how to improve the scalability of prefiltering techniques for semantic search, comparing LSH indexes with Hierarchical Navigable Small Worlds.&lt;/li&gt;&lt;li&gt;Our experiments show that HNSW drastically improves the runtime of semantic table search by 4.7X on average whilst retaining the high-quality tables.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.24998</id>
-    <title>From Industrial Product Documentation to Automated Digital Product Passport Generation: An Experimental Study of Large Language Models</title>
-    <link href="https://arxiv.org/abs/2611.24998"/>
-    <updated>2026-11-20T09:07:46Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Manufacturing companies that are planning to sell certain products in the European Union (EU) will be required to provide mandatory digital product passports (DPPs).&lt;/p&gt;&lt;p&gt;Manufacturing companies that are planning to sell certain products in the European Union (EU) will be required to provide mandatory digital product passports (DPPs). The use of DPPs is to provide standardized product information throughout multiple product life cycles in a circular economy. Required passport information, such as technical specifications, material composition, and environmental product footprint, is available in manufacturers' data sources but is scattered across different heterogeneous systems, documents, and data formats.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The use of DPPs is to provide standardized product information throughout multiple product life cycles in a circular economy.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
