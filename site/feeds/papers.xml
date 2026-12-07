@@ -4,7 +4,35 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-06T09:26:22Z</updated>
+  <updated>2026-12-07T10:29:33Z</updated>
+  <entry>
+    <id>openalex:W7171696748</id>
+    <title>FunnelAL: Retrieve-then-Rank Active Learning for Single-Class Discovery</title>
+    <link href="https://openreview.net/forum?id=KYXQ2PMGHg"/>
+    <updated>2026-12-07T10:29:26Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[T2] TMLR&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; We present FunnelAL, a retrieve-then-rank active learning system for single-class discovery, which adapts the multi-stage funnel architecture of industrial recommender systems to data annotation.&lt;/p&gt;&lt;p&gt;We present FunnelAL, a retrieve-then-rank active learning system for single-class discovery, which adapts the multi-stage funnel architecture of industrial recommender systems to data annotation. Starting from one positive and one negative example, FunnelAL repeats three stages: (1) embedding-based retrieval that narrows the corpus to a candidate set, (2) a ranking stage that exploits a learned ranker (RankNet) and, once batch precision falls, mixes in committee-based exploration (QBC), and (3) the annotator's labels, which refine both stages for the next round. We evaluate on five datasets, three benchmarks and two large corpora of up to 2.7 million images, each with two different pretrained encoders, DINOv2 and CLIP.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;On the three benchmarks it discovers positives significantly faster than the classical and uncertainty-based baselines and than PF-MA, and no significant difference from PF-MA's final F1 was detected.&lt;/li&gt;&lt;li&gt;With CLIP, FunnelAL discovers significantly faster than it on three of the five.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Three, Neither, Each&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.07772</id>
+    <title>Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence</title>
+    <link href="https://arxiv.org/abs/2612.07772"/>
+    <updated>2026-12-07T10:29:26Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Long-running AI agents continuously generate observations, tool results, state updates, artifacts, memories, and inter-agent messages.&lt;/p&gt;&lt;p&gt;Long-running AI agents continuously generate observations, tool results, state updates, artifacts, memories, and inter-agent messages. Reusing these records requires semantic retrieval together with object identity, causal provenance, temporal validity, and access scope. Existing systems often distribute these responsibilities across relational databases, vector databases, and hybrid storage systems, leaving applications to coordinate state evolution, cross-object relationships, and evidence reconstruction.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present Plasmod, an agent-native database that manages evolving execution contexts as persistent database state.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.07423</id>
+    <title>EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG</title>
+    <link href="https://arxiv.org/abs/2612.07423"/>
+    <updated>2026-12-07T10:29:26Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors.&lt;/p&gt;&lt;p&gt;Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device replication, in a 324 KB library.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings.&lt;/li&gt;&lt;li&gt;First, we document and quantify a pitfall in HNSW construction that mature libraries avoid but that is easy to introduce: when over-full neighbour lists are trimmed by distance alone, the long-range links kept by diversity-based selection are lost, and on…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.06699</id>
+    <title>Vector Joins in a GPU SQL Engine</title>
+    <link href="https://arxiv.org/abs/2612.06699"/>
+    <updated>2026-12-07T10:29:26Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Vectors are becoming a standard data type in databases.&lt;/p&gt;&lt;p&gt;Vectors are becoming a standard data type in databases. While database engines typically serve vector search as a lookup of one query vector or a small batch, a growing class of workloads require joining two columns of vectors within a query, such as semantic deduplication, entity resolution, and offline recommendation. We call this operation a vector join.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present a GPU-optimized vector join operator, its exact and approximate variants, and integrate it into Sirius, a GPU-native analytics engine.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; C4, MS MARCO-1M&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>openalex:W7242648786</id>
     <title>Pre-registration: Fast, faithful, or both? BLAST services and embedding-based vector search for protein homology retrieval</title>
@@ -396,33 +424,5 @@
     <link href="https://arxiv.org/abs/2611.25374"/>
     <updated>2026-11-20T09:07:46Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; In the AI era, approximate nearest neighbor (ANN) search on vector databases is critical as it supports similarity retrieval over high-dimensional vectors, which is essential for many large language model (LLM)…&lt;/p&gt;&lt;p&gt;In the AI era, approximate nearest neighbor (ANN) search on vector databases is critical as it supports similarity retrieval over high-dimensional vectors, which is essential for many large language model (LLM) applications. To reduce costs and improve scalability, vector databases are often outsourced to cloud servers, raising privacy concerns for users whose query vectors contain sensitive information. In this work, we study the problem of asymmetric privacy-preserving ANN search, where the vector database is public but user queries must remain private from an untrusted cloud server.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To reduce costs and improve scalability, vector databases are often outsourced to cloud servers, raising privacy concerns for users whose query vectors contain sensitive information.&lt;/li&gt;&lt;li&gt;To solve this problem, we propose ObliSC, an efficient privacy-preserving search framework that protects query privacy against access-pattern leakage.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ANN, Across&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.26609</id>
-    <title>Variants of Beam Search for DiskANN</title>
-    <link href="https://arxiv.org/abs/2611.26609"/>
-    <updated>2026-11-20T09:07:46Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Graph-based data structures such as DiskANN, HNSW, and NSG constitute the state of the art for large-scale approximate nearest-neighbor (ANN) search.&lt;/p&gt;&lt;p&gt;Graph-based data structures such as DiskANN, HNSW, and NSG constitute the state of the art for large-scale approximate nearest-neighbor (ANN) search. Indyk and Xu introduced the notion of $α$-reachable graphs, which include graphs built by DiskANN's slow-preprocessing construction, and proved that greedy search achieves an approximation factor of $\tfrac{α+1}{α-1}$. Independently, Al-Jazzazi et al. proposed adaptive beam search (ABS) with a relaxation parameter $γ&amp;gt; 0$, showing a $\tfrac{2}γ$ approximation on navigable graphs ($α\approx 1$), where greedy search admits no guarantees.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Beyond these theoretical results, we design a beam predictor using features inspired by fine-grained analysis of ABS, trained via a constrained objective that minimizes mean distance computations subject to a target recall.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Big-ANN&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.25416</id>
-    <title>Standardized Tolerance for Adaptive Reuse and Repair: A Method for HNSW Migration Under Embedding Model Change Scenarios</title>
-    <link href="https://arxiv.org/abs/2611.25416"/>
-    <updated>2026-11-20T09:07:46Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; When an embedding model changes, the same collection is re-encoded, and its vector index must be adapted to the new embedding space.&lt;/p&gt;&lt;p&gt;When an embedding model changes, the same collection is re-encoded, and its vector index must be adapted to the new embedding space. Because the source and target vectors represent the same objects, suitable connections in the source index can be reused. We propose STARR (Standardized Tolerance for Adaptive Reuse and Repair) to migrate HNSW indexes after an embedding model change.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We propose STARR (Standardized Tolerance for Adaptive Reuse and Repair) to migrate HNSW indexes after an embedding model change.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.25738</id>
-    <title>CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval</title>
-    <link href="https://arxiv.org/abs/2611.25738"/>
-    <updated>2026-11-20T09:07:46Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Continuous generative retrievers powered by flow matching and diffusion sample multiple queries in item embedding space for parallel approximate nearest-neighbor (ANN) search under fixed retrieval budgets.&lt;/p&gt;&lt;p&gt;Continuous generative retrievers powered by flow matching and diffusion sample multiple queries in item embedding space for parallel approximate nearest-neighbor (ANN) search under fixed retrieval budgets. However, optimizing distribution diversity or target-level interest separation ignores set-level retrieval geometry: sampled queries collapse onto overlapping ANN neighborhoods, while discrete top-K lookup and single-target supervision block end-to-end coverage optimization. We introduce CACO (Coverage-Aware Coordinated Optimization), a lightweight self-supervised post-training framework that coordinates queries from frozen flow-matching and diffusion retrievers toward complementary item coverage with negligible additional inference latency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We introduce CACO (Coverage-Aware Coordinated Optimization), a lightweight self-supervised post-training framework that coordinates queries from frozen flow-matching and diffusion retrievers toward complementary item coverage with negligible additional…&lt;/li&gt;&lt;li&gt;CACO uses empirical retrieval frequencies across sampled reference queries as a relevance proxy, formulating a label-free coverage objective that improves recall across all 30 backbone-dataset settings in offline greedy selection experiments.&lt;/li&gt;&lt;li&gt;On eight public benchmarks and an in-house 24-partition streaming industrial dataset, CACO improves Recall@100 by up to 23.7% and Recall@400 by up to 23.9% over the strongest baseline, cuts inter-query overlap by 53.3%-64.9%, and adds only 0.5%-3.0% inference…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Amazon Reviews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7235937446</id>
-    <title>Revocation Window in RAG: Quantifying Unauthorized Retrieval Exposure During Access-Control Propagation</title>
-    <link href="https://doi.org/10.5281/zenodo.24345719"/>
-    <updated>2026-11-20T09:07:46Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Retrieval-Augmented Generation (RAG) systems often store document chunks in a vector index together with a copy of their access-control metadata.&lt;/p&gt;&lt;p&gt;Retrieval-Augmented Generation (RAG) systems often store document chunks in a vector index together with a copy of their access-control metadata. When a user's permission is revoked in the authoritative permission store, this indexed copy may remain stale, allowing the vector database to keep returning protected content. This paper measures the duration of this revocation window and separates two outcomes: unauthorized index retrieval, in which the vector database returns a protected chunk, and LLM-context exposure, in which that chunk reaches the context assembled for the language model.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Query-time and hybrid authorization blocked protected content at the first post-revocation probe (0 ms at probe resolution) even though the stale index kept returning it, while the no-worker control never achieved stable enforcement within the window.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
