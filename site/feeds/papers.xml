@@ -4,7 +4,21 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-11T17:06:21Z</updated>
+  <updated>2026-12-12T16:02:42Z</updated>
+  <entry>
+    <id>openalex:W7250382369</id>
+    <title>AI Meeting Assistant for Live Transcription, Smart Task Tracking and Knowledge Retrieval from Meeting History</title>
+    <link href="https://doi.org/10.5281/zenodo.25079398"/>
+    <updated>2026-12-12T16:02:33Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Many decisions, action items and unanswered questions are created during online meetings, but they cannot be found, followed up or reused in a searchable manner.&lt;/p&gt;&lt;p&gt;Many decisions, action items and unanswered questions are created during online meetings, but they cannot be found, followed up or reused in a searchable manner. Tools that are available today can provide captions or a summary of one meeting, but they do not relate an upcoming meeting to the tasks and issues of previous meetings. This paper introduces Meeting Flow AI, an AI meeting assistant that operates in 12 steps: it captures meeting audio, transcribes the content into real-time captions, saves the transcript with speaker names and timestamps, analyzes it with a large language model, summarizes the content with key points, extracts action items and creates tasks.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Tools that are available today can provide captions or a summary of one meeting, but they do not relate an upcoming meeting to the tasks and issues of previous meetings.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7250385813</id>
+    <title>Smart Campus Academic &amp; Placement Guide: A Role Governed Hybrid RAG Platform for Institutional Guidance</title>
+    <link href="https://doi.org/10.5281/zenodo.25092606"/>
+    <updated>2026-12-12T16:02:33Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; This paper presents the Smart Campus Academic &amp;amp; Placement Guide, an AI-powered platform based on Retrieval-Augmented Generation (RAG) that provides centralized, reliable, and role-based access to academic and placement…&lt;/p&gt;&lt;p&gt;This paper presents the Smart Campus Academic &amp;amp; Placement Guide, an AI-powered platform based on Retrieval-Augmented Generation (RAG) that provides centralized, reliable, and role-based access to academic and placement information in educational institutions. The system uses hybrid search (BM25 and dense vector retrieval), Large Language Models (LLMs), and Role-Based Access Control (RBAC) to deliver context-aware answers with document and page-level citations. It aims to reduce information fragmentation, minimize manual effort, improve information accessibility, and prevent inaccurate AI-generated responses through verified document retrieval and safe fallback mechanisms.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;It aims to reduce information fragmentation, minimize manual effort, improve information accessibility, and prevent inaccurate AI-generated responses through verified document retrieval and safe fallback mechanisms.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>openalex:W7130713747</id>
     <title>Reverse Neighbor Sliding and Order Selection for Efficient Multi-Proximity Graph Merging</title>
@@ -410,19 +424,5 @@
     <link href="https://oro.open.ac.uk/112994/"/>
     <updated>2026-12-01T18:02:51Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] Open Research Online (The Open University)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; People who wear a stress-detecting device usually see only a verdict, such as “stressed, 87% confident”, with no account of what produced it.&lt;/p&gt;&lt;p&gt;People who wear a stress-detecting device usually see only a verdict, such as “stressed, 87% confident”, with no account of what produced it. As part of the SAGEXP (Stress Awareness and Generative Explanations) research project of the KMi Summer Scholarships for Black Students 2026, this paper describes a retrieval-augmented generation (RAG) assistant that explains a wearable stress classifier’s output in plain language and ties each answer to a curated knowledge base. It asks how a RAG architecture can turn the output of a multi-modal physiological classifier into understandable explanations while limiting unsupported content, and what retrieval design is practical when the system has to run publicly, and at zero cost.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;BM25 improved this only marginally (71%).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.36963</id>
-    <title>SURF: Substring Filtered Approximate Nearest Neighbor Search</title>
-    <link href="https://arxiv.org/abs/2611.36963"/>
-    <updated>2026-11-30T10:31:50Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Given a collection of objects ${O}$ with high-dimensional vectors and associated strings, such as product images and their textual descriptions, filtered approximate nearest neighbor (ANN) search retrieves vectors…&lt;/p&gt;&lt;p&gt;Given a collection of objects ${O}$ with high-dimensional vectors and associated strings, such as product images and their textual descriptions, filtered approximate nearest neighbor (ANN) search retrieves vectors similar to a query vector $q$ while satisfying a user-specified predicate. We study substring filtered ANN search, where eligible objects are those whose string attributes contain a query string as a substring. Existing methods are sensitive to query selectivity: they either enumerate large qualifying sets or traverse many non-qualifying objects, incurring redundant distance computations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We propose SURF, an index featuring a provably minimal suffix automaton that confines graph traversal to objects satisfying the substring predicate.&lt;/li&gt;&lt;li&gt;To further reduce its index cost, we develop ComSURF, which introduces path and ancestor compression and optimally combines them through a dynamic programming algorithm.&lt;/li&gt;&lt;li&gt;We also extend our approach to support SQL LIKE predicate queries with two wildcards.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7240546522</id>
-    <title>SCIENCE BFSP CoS | WP10 | D10.2 A fine tuned LLM to be deposited on HuggingFace/Zenodo</title>
-    <link href="https://doi.org/10.5281/zenodo.24638744"/>
-    <updated>2026-11-30T10:31:50Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; The scientific literature on biodiversity is growing faster than practitioners can manually review.&lt;/p&gt;&lt;p&gt;The scientific literature on biodiversity is growing faster than practitioners can manually review. Taxonomic treatments, ecological observations, and species descriptions are distributed across millions of records in MEDLINE, Plazi, and PubMed Central (PMC), all available via Biodiversity PMC, the One Health Library, supported by the SIB Literature Services (SIBiLS). SIBiLS is supported by a powerful search interface, powered with keyword search and Question-Answering.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Taxonomic treatments, ecological observations, and species descriptions are distributed across millions of records in MEDLINE, Plazi, and PubMed Central (PMC), all available via Biodiversity PMC, the One Health Library, supported by the SIB Literature…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; PubMed, BioASQ&lt;/p&gt;</content>
   </entry>
 </feed>
