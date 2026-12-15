@@ -4,7 +4,49 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-14T16:19:25Z</updated>
+  <updated>2026-12-15T20:52:37Z</updated>
+  <entry>
+    <id>arxiv:2612.21906</id>
+    <title>Rethinking Vector Search in Databases with Local Indexes</title>
+    <link href="https://arxiv.org/abs/2612.21906"/>
+    <updated>2026-12-15T20:52:30Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; We propose to rethink vector indexing in databases by adapting vector storage and lookup to the facilities of a DBMS, rather than bolting a vector library onto it.&lt;/p&gt;&lt;p&gt;We propose to rethink vector indexing in databases by adapting vector storage and lookup to the facilities of a DBMS, rather than bolting a vector library onto it. Concretely, we introduce DuckIR, a deep database integration of PDX vector indexing in DuckDB that creates one local index per DuckDB row group. Doing so defeats many standing vector search problems: it achieves efficient ingestion at any scale, resilience against distribution drift, parallelism of all operations via row groups, and efficient execution of queries that contain both database and vector predicates.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Concretely, we introduce DuckIR, a deep database integration of PDX vector indexing in DuckDB that creates one local index per DuckDB row group.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Cohere6M, Cohere1M, SIFT, Cohere113M&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.21696</id>
+    <title>Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation</title>
+    <link href="https://arxiv.org/abs/2612.21696"/>
+    <updated>2026-12-15T20:52:30Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Production search and recommendation return hundreds to thousands of results for downstream reranking.&lt;/p&gt;&lt;p&gt;Production search and recommendation return hundreds to thousands of results for downstream reranking. Existing disk-based ANNS systems then spend most I/Os fetching on-disk full-precision vectors of candidates already discovered, which lowers throughput and raises latency. Under typical search and recommendation settings, adjacency lists take most of a graph index's space.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Existing disk-based ANNS systems then spend most I/Os fetching on-disk full-precision vectors of candidates already discovered, which lowers throughput and raises latency.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7252233815</id>
+    <title>WarpVec 2.0: Zero-Codebook, Training-Free Encrypted GPU Vector Retrieval via Involutory F2-Chirp Bit-Plane Kernels</title>
+    <link href="https://doi.org/10.5281/zenodo.25173749"/>
+    <updated>2026-12-15T20:52:30Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; WarpVec 2.0 is a zero-codebook (0 B LUT), training-free (0.00 s) GPU vector search engine built around a tenant-keyed involutory F2-Chirp orthogonal transform, streaming cone-mean centering (2 KB overhead), and fused…&lt;/p&gt;&lt;p&gt;WarpVec 2.0 is a zero-codebook (0 B LUT), training-free (0.00 s) GPU vector search engine built around a tenant-keyed involutory F2-Chirp orthogonal transform, streaming cone-mean centering (2 KB overhead), and fused CUDA bit-plane popcount kernels. A 64-byte Level-1 binary bit-plane scan narrows candidates in a single GPU pass, followed by an ultra-compact 4-bit Max-Lloyd Level-2 re-ranker totaling 1.021 bits/dim effective bandwidth. Evaluated on real 100,000-vector 512-D CLIP embeddings on an NVIDIA RTX 3060 12 GB, WarpVec 2.0 achieves 92.89% Float-NN5@10 (Panel 1) and 92.66% Float-NN5@10 (Blind Panel 2, Top-1 = 183/512 vs.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A 64-byte Level-1 binary bit-plane scan narrows candidates in a single GPU pass, followed by an ultra-compact 4-bit Max-Lloyd Level-2 re-ranker totaling 1.021 bits/dim effective bandwidth.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.20425</id>
+    <title>Clearline: Multi-Host Dynamic Vector Search on Non-Coherent CXL Memory</title>
+    <link href="https://arxiv.org/abs/2612.20425"/>
+    <updated>2026-12-15T20:52:30Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Graph-based approximate nearest neighbor search (ANNS) is widely used in recommendation and retrieval-augmented generation.&lt;/p&gt;&lt;p&gt;Graph-based approximate nearest neighbor search (ANNS) is widely used in recommendation and retrieval-augmented generation. CXL shared memory is a promising substrate for serving dynamic ANNS graph indexes across hosts: load/store access to a single graph copy avoids the storage and update costs of replication and the cross-shard search overhead of sharding. However, shared CXL memory typically lacks cross-host cache coherence and atomics.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;CXL shared memory is a promising substrate for serving dynamic ANNS graph indexes across hosts: load/store access to a single graph copy avoids the storage and update costs of replication and the cross-shard search overhead of sharding.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.21497</id>
+    <title>Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference</title>
+    <link href="https://arxiv.org/abs/2612.21497"/>
+    <updated>2026-12-15T20:52:30Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Large language model (LLM) inference places high demands on memory capacity and bandwidth through model weights and the key-value (KV) cache.&lt;/p&gt;&lt;p&gt;Large language model (LLM) inference places high demands on memory capacity and bandwidth through model weights and the key-value (KV) cache. We present Page Parcels, a memory-system organization that stores these data in a compact, bit-exact form and reconstructs native FP8 or BF16 values before computation. A fixed-width exponent code, an outlier stream, and unchanged sign and mantissa fields provide the evaluated lossless codec.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present Page Parcels, a memory-system organization that stores these data in a compact, bit-exact form and reconstructs native FP8 or BF16 values before computation.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; MultiNews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.21129</id>
+    <title>Evaluating AI Assistants for Scientific Computing with Archi</title>
+    <link href="https://arxiv.org/abs/2612.21129"/>
+    <updated>2026-12-15T20:52:30Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; AI agents are increasingly deployed for operations in scientific computing facilities, but how accurate they are, and which design choices matter, is rarely measured.&lt;/p&gt;&lt;p&gt;AI agents are increasingly deployed for operations in scientific computing facilities, but how accurate they are, and which design choices matter, is rarely measured. We evaluate agents built with Archi, an open-source framework for operational AI agents in scientific computing, across three deployments. Two serve the CMS experiment at CERN, CMS Computing Operations and the CMS Remote Analysis Builder (CRAB), and one serves MIT's SubMIT Analysis Facility.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We evaluate agents built with Archi, an open-source framework for operational AI agents in scientific computing, across three deployments.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>openalex:W7250723047</id>
     <title>Qyntara Nexus: Air-Gapped Local-AI 3D Authoring, Quad-Topology &amp; Multi-Engine QA Platform for Autodesk Maya</title>
@@ -382,47 +424,5 @@
     <link href="https://arxiv.org/abs/2611.40064"/>
     <updated>2026-12-01T18:02:51Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[T1] NeurIPS 2026&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; In the $k$-diverse nearest neighbor search problem, the input is a dataset in which each point is assigned a color, and given a query $q$, the goal is to retrieve $k$ approximate nearest neighbors with distinct colors.&lt;/p&gt;&lt;p&gt;In the $k$-diverse nearest neighbor search problem, the input is a dataset in which each point is assigned a color, and given a query $q$, the goal is to retrieve $k$ approximate nearest neighbors with distinct colors. This color diversity metric is essential for information retrieval tasks where results are required to have different categories, e.g., recommending products from different sellers. Previous state-of-the-art solution by Anand et al. [ICML 2025] constructs a diversity-aware graph to meet this requirement.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Previous state-of-the-art solution by Anand et al. [ICML 2025] constructs a diversity-aware graph to meet this requirement.&lt;/li&gt;&lt;li&gt;To break this barrier, we propose a novel color bucketing framework that selects a subset of colors in each bucket and instantiates an independent approximate nearest neighbor search algorithm on the corresponding points.&lt;/li&gt;&lt;li&gt;In addition, the space usage to store the data structure matches or improves upon prior methods.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; LAION, OpenAI Embeddings, ArXiv-for-fanns&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.41192</id>
-    <title>Ledger: Learned Budget Allocation For Approximate Nearest Neighbor Search</title>
-    <link href="https://arxiv.org/abs/2611.41192"/>
-    <updated>2026-12-01T18:02:51Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Approximate nearest neighbor (ANN) search is increasingly used to power retrieval-augmented generation (a.k.a.&lt;/p&gt;&lt;p&gt;Approximate nearest neighbor (ANN) search is increasingly used to power retrieval-augmented generation (a.k.a. RAG) pipelines, which are used to ground LLMs in external data. To keep retrieval accurate, existing methods set the search effort of a query before it runs, with the goal of hitting a predefined "recall target" at any cost.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Given a batch of queries, Ledger first executes a "probe" up to the sparse upper layer of a hierarchical graph (e.g., HNSW), where a sample of features tells us how hard a query is.&lt;/li&gt;&lt;li&gt;With these tables, we show that our problem can be seen as an instance of the multiple-choice knapsack problem, which Ledger solves to allocate budgets across a mix of easy and hard queries in the workload.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.41219</id>
-    <title>SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks</title>
-    <link href="https://arxiv.org/abs/2611.41219"/>
-    <updated>2026-12-01T18:02:51Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Object detection from unmanned aerial vehicles (UAVs) is an important task in edge intelligence, but UAVs' endurance is severely limited by the high energy consumption of conventional Artificial Neural Networks (ANNs).&lt;/p&gt;&lt;p&gt;Object detection from unmanned aerial vehicles (UAVs) is an important task in edge intelligence, but UAVs' endurance is severely limited by the high energy consumption of conventional Artificial Neural Networks (ANNs). While Spiking Neural Networks (SNNs) offer a promising, energy-efficient alternative, an accuracy gap remains in complex aerial scenes. In this paper, we identify that this gap may derive from the intrinsic frequency-domain properties of spiking neurons: they act as a temporal low-pass filter, attenuating high-frequency information crucial for encoding precision, and as a spatial "low-cut" filter, eroding low-frequency components vital for representing prevalent small objects in aerial imagery.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To overcome these challenges, we propose SNN-STEM: spatial and temporal enhancement modules.&lt;/li&gt;&lt;li&gt;Our temporal module enriches input with multi-frequency cues via a novel RGB-F encoding, while our spatial module supplements attenuated low-frequency signals using a frequency-aware shortcut.&lt;/li&gt;&lt;li&gt;Extensive experiments on the VisDrone and VHR-10 datasets demonstrate that SNN-STEM consistently boosts the performance of state-of-the-art SNN detectors with minimal overheads.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; VHR-10, VisDrone&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.40712</id>
-    <title>Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search</title>
-    <link href="https://arxiv.org/abs/2611.40712"/>
-    <updated>2026-12-01T18:02:51Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions.&lt;/p&gt;&lt;p&gt;Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID) queries but often require substantially more distance computations for OOD queries to achieve the same recall. Although existing OOD methods use sampled queries to improve graph construction, searches still need to examine many candidates.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Although existing OOD methods use sampled queries to improve graph construction, searches still need to examine many candidates.&lt;/li&gt;&lt;li&gt;In this paper, we propose Matrix, a graph-based index that learns how to adjust distances during graph construction.&lt;/li&gt;&lt;li&gt;To further improve search efficiency, we learn a binary tree from sampled OOD queries and their nearest neighbors to quickly select suitable entry vertices.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; LAION, OOD&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.39745</id>
-    <title>SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling</title>
-    <link href="https://arxiv.org/abs/2611.39745"/>
-    <updated>2026-12-01T18:02:51Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Electroencephalography (EEG) reflects the dynamics of underlying neuronal activity.&lt;/p&gt;&lt;p&gt;Electroencephalography (EEG) reflects the dynamics of underlying neuronal activity. However, most EEG decoding methods rely on artificial neural networks (ANNs), which use dense, continuous-valued computations that differ fundamentally from the discrete, spike-driven (0/1) communication of biological neural systems. Spiking neural networks (SNNs) provide a biologically inspired alternative by modeling spike timing explicitly, offering fine-grained spatiotemporal processing and potential advantages for transient EEG event prediction and brain-state classification.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To address this challenge, we propose SpikeEEGNet, a highly efficient SNN framework coupled with a self-supervised spike-driven masked autoencoder (SMAE) pretraining paradigm.&lt;/li&gt;&lt;li&gt;Experiments on five datasets, including three motor-imagery benchmarks and two early seizure-prediction cohorts--one of which is a private clinical cohort comprising 20 subjects--show that SpikeEEGNet consistently matches or surpasses state-of-the-art (SOTA)…&lt;/li&gt;&lt;li&gt;In the challenging early seizure prediction task on our private clinical cohort, SpikeEEGNet achieves the highest AUROC of 0.734 and improves sensitivity to 67.8\%, demonstrating its potential for efficient clinical EEG monitoring.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; C4, OpenBMI, CHB-MIT, IV 2b&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.39006</id>
-    <title>Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion</title>
-    <link href="https://arxiv.org/abs/2611.39006"/>
-    <updated>2026-12-01T18:02:51Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Spiking neural networks (SNNs) hold considerable promise owing to their low power consumption.&lt;/p&gt;&lt;p&gt;Spiking neural networks (SNNs) hold considerable promise owing to their low power consumption. Converting artificial neural networks (ANNs) into spiking counterparts provides an effective route to high-performance SNNs. However, the rate-coding schemes employed by many existing conversion methods necessitate more time steps than directly trained SNNs, resulting in increased energy consumption.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;In this work, we propose a brain-inspired Temporal Predictive Coding (TPC) framework for ANN-to-SNN conversion.&lt;/li&gt;&lt;li&gt;This approach improves the network's conversion accuracy and significantly reduces the required time-steps.&lt;/li&gt;&lt;li&gt;Experimental results across vision (CNNs and Transformers), language (BERT) and multimodal (Vision-Language Models) tasks demonstrate that the proposed TPC framework significantly improves accuracy while reducing time-steps and energy consumption, achieving…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; GLUE, ImageNet-1K&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.38913</id>
-    <title>MAP-Bench: Benchmarking Cross-Model Analytical Pipelines in Multi-Model Database Systems</title>
-    <link href="https://arxiv.org/abs/2611.38913"/>
-    <updated>2026-12-01T18:02:51Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Multi-model database systems are evolving to natively support relational, document, graph, and increasingly vector data.&lt;/p&gt;&lt;p&gt;Multi-model database systems are evolving to natively support relational, document, graph, and increasingly vector data. This trend is driven by applications like Retrieval-Augmented Generation (RAG), which require cross-model analytical pipelines. However, existing multi-model benchmarks lack vector integration, rely on synthetic data struggling to preserve cross-model semantic consistency, and organize workloads by application domains rather than execution characteristics.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To bridge this gap, we present MAP-Bench, a benchmark for cross-model analytical pipelines over these data models.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ETL-derived&lt;/p&gt;</content>
   </entry>
 </feed>
