@@ -4,7 +4,35 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-15T20:52:37Z</updated>
+  <updated>2026-12-16T12:51:48Z</updated>
+  <entry>
+    <id>arxiv:2612.23332</id>
+    <title>Approximate Orthogonal Vectors and Diameter via Regularity Lemma</title>
+    <link href="https://arxiv.org/abs/2612.23332"/>
+    <updated>2026-12-16T12:51:43Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[T1] STOC 2026&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; We develop algorithms for the approximate Orthogonal Vectors (OV) and Diameter problems over the Hamming space.&lt;/p&gt;&lt;p&gt;We develop algorithms for the approximate Orthogonal Vectors (OV) and Diameter problems over the Hamming space. Prior work exhibited an intriguing sharp transition: for approximation factor $c=2$, the algorithms are simple and run in $\tilde{O}(nd)$ time; whereas already for $c=2-δ$, the best known approach has been to reduce the problems to nearest neighbor search, leading to solutions with runtimes of the form $n^{1+Ω(1)}$. Our algorithms solve $(2-δ)$-approximate OV and Diameter with runtimes of $n^{1+O(δ)}$ and $n^{1+O(\sqrtδ)}$, respectively.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The improvement also holds for the online (data structure) versions: online OV and Furthest Neighbor Search (FNS).&lt;/li&gt;&lt;li&gt;This is the first direct improvement for approximate FNS in the Hamming space since [Goel, Indyk, Varadarajan 2001].&lt;/li&gt;&lt;li&gt;Our approach consists of two key steps.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.24657</id>
+    <title>CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search</title>
+    <link href="https://arxiv.org/abs/2612.24657"/>
+    <updated>2026-12-16T12:51:43Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cost of collection-wide memory.&lt;/p&gt;&lt;p&gt;SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cost of collection-wide memory. We present CoSearch, which combines estimates from point codes in memory and edge codes stored with parent SSD records. CoSearch builds on CoEst, a unified unbiased inner-product estimator with variance and probability bounds that guide codebook design and fusion.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present CoSearch, which combines estimates from point codes in memory and edge codes stored with parent SSD records.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.25039</id>
+    <title>Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory</title>
+    <link href="https://arxiv.org/abs/2612.25039"/>
+    <updated>2026-12-16T12:51:43Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it.&lt;/p&gt;&lt;p&gt;A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;How can such a plugin show that it loses no message and stores no silent copy?&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.23892</id>
+    <title>SmallVoro: Allocating Angular Detail in Power Foam</title>
+    <link href="https://arxiv.org/abs/2612.23892"/>
+    <updated>2026-12-16T12:51:43Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; In the Power Foam models we study, a surface cell stores directional color at eight detail sites.&lt;/p&gt;&lt;p&gt;In the Power Foam models we study, a surface cell stores directional color at eight detail sites. Even when nearby sites see almost constant color, a fixed-width dictionary representation stores direction and color indices for every lobe. SmallVoro allocates angular resolution once per cell according to the visible error from reducing its support.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Even when nearby sites see almost constant color, a fixed-width dictionary representation stores direction and color indices for every lobe.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.21906</id>
     <title>Rethinking Vector Search in Databases with Local Indexes</title>
@@ -396,33 +424,5 @@
     <link href="https://doi.org/10.5281/zenodo.24717625"/>
     <updated>2026-12-02T23:20:47Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; In modern healthcare, it is crucial to obtain accurate and trustworthy medical information quickly.&lt;/p&gt;&lt;p&gt;In modern healthcare, it is crucial to obtain accurate and trustworthy medical information quickly. General-purpose language models can struggle in clinical settings because they may produce incorrect information, misuse medical terminology, or lack suitable safety checks. To address these limitations, this work presents a medical question-answering system that combines a biomedical language model with a retrieval-based knowledge source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;General-purpose language models can struggle in clinical settings because they may produce incorrect information, misuse medical terminology, or lack suitable safety checks.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.00528</id>
-    <title>Spatial Precedent as Generative Resource: A Retrieval and Adaptation Framework for Residential Floor Plan Design</title>
-    <link href="https://arxiv.org/abs/2612.00528"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Generative models for floor plan design are becoming more capable of synthesising layouts from scratch, obscuring the connection between computational output and the design knowledge black-boxed in their weights.&lt;/p&gt;&lt;p&gt;Generative models for floor plan design are becoming more capable of synthesising layouts from scratch, obscuring the connection between computational output and the design knowledge black-boxed in their weights. This paper presents a framework that instead makes the RPLAN corpus of 80,000 human-designed residential floor plans accessible as a generative resource. Each plan is encoded through a 64-dimensional descriptor combining a Fourier boundary signature, entrance geometry, and room composition.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This paper presents a framework that instead makes the RPLAN corpus of 80,000 human-designed residential floor plans accessible as a generative resource.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; RPLAN&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.00284</id>
-    <title>Approximate Reverse Indexing for Ephemeral Content Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.00284"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Live streams are available only while a creator is broadcasting, creating a distinct content-retrieval problem for recommendations.&lt;/p&gt;&lt;p&gt;Live streams are available only while a creator is broadcasting, creating a distinct content-retrieval problem for recommendations. Retrieving relevant live streams at scale requires freshness, coverage across long-tail watch histories, and low compute cost. Existing approximate nearest-neighbor (ANN) architectures cannot satisfy all three requirements at once: batch indexes go stale, while streaming scans demand high serving compute.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present Approximate Reverse Indexing (ARI), which exploits the asymmetry between serving query rates and candidate publish rates.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7242008248</id>
-    <title>A New Era of Archaeology</title>
-    <link href="https://doi.org/10.5281/zenodo.24588777"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Archaeology holds far more data than it can process by hand.&lt;/p&gt;&lt;p&gt;Archaeology holds far more data than it can process by hand. Excavation reports, photographs, LiDAR and satellite imagery, 3D scans, aDNA and isotope analyses mostly sit unread in archives. This presentation argues that archaeology today is a pipeline of models and data, in which AI acts as a shared data layer linking the many disciplines the field draws on.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Excavation reports, photographs, LiDAR and satellite imagery, 3D scans, aDNA and isotope analyses mostly sit unread in archives.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2611.40064</id>
-    <title>Fast Diverse Nearest Neighbor Search</title>
-    <link href="https://arxiv.org/abs/2611.40064"/>
-    <updated>2026-12-01T18:02:51Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[T1] NeurIPS 2026&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; In the $k$-diverse nearest neighbor search problem, the input is a dataset in which each point is assigned a color, and given a query $q$, the goal is to retrieve $k$ approximate nearest neighbors with distinct colors.&lt;/p&gt;&lt;p&gt;In the $k$-diverse nearest neighbor search problem, the input is a dataset in which each point is assigned a color, and given a query $q$, the goal is to retrieve $k$ approximate nearest neighbors with distinct colors. This color diversity metric is essential for information retrieval tasks where results are required to have different categories, e.g., recommending products from different sellers. Previous state-of-the-art solution by Anand et al. [ICML 2025] constructs a diversity-aware graph to meet this requirement.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Previous state-of-the-art solution by Anand et al. [ICML 2025] constructs a diversity-aware graph to meet this requirement.&lt;/li&gt;&lt;li&gt;To break this barrier, we propose a novel color bucketing framework that selects a subset of colors in each bucket and instantiates an independent approximate nearest neighbor search algorithm on the corresponding points.&lt;/li&gt;&lt;li&gt;In addition, the space usage to store the data structure matches or improves upon prior methods.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; LAION, OpenAI Embeddings, ArXiv-for-fanns&lt;/p&gt;</content>
   </entry>
 </feed>
