@@ -4,7 +4,28 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-16T12:51:48Z</updated>
+  <updated>2026-12-17T07:44:09Z</updated>
+  <entry>
+    <id>arxiv:2612.25910</id>
+    <title>A Composable Graph Index for Hybrid Vector Search</title>
+    <link href="https://arxiv.org/abs/2612.25910"/>
+    <updated>2026-12-17T07:44:00Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Hybrid search combines approximate nearest neighbor search with predicates over structured attributes, such as category or price conditions.&lt;/p&gt;&lt;p&gt;Hybrid search combines approximate nearest neighbor search with predicates over structured attributes, such as category or price conditions. For graph-based methods, a graph built over the full dataset typically reflects vector proximity and may lack useful edges among objects satisfying a predicate. When only a small fraction of objects satisfy it, restricting traversal to them may break search paths, while traversing other objects adds overhead.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present iPreGraph, a composable graph indexing framework for general Boolean predicates over multiple structured attributes.&lt;/li&gt;&lt;li&gt;At Recall@10 &amp;gt;= 0.90, iPreGraph outperforms all evaluated baselines on most workloads, delivering up to 41.7 times the throughput of the fastest baseline on the same workload.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.26411</id>
+    <title>AstralCache: Semantic Caching via Answer Selection and Trusted Reuse with Adaptive Learning</title>
+    <link href="https://arxiv.org/abs/2612.26411"/>
+    <updated>2026-12-17T07:44:00Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Semantic caching reduces inference costs by reusing previously generated responses for semantically similar requests.&lt;/p&gt;&lt;p&gt;Semantic caching reduces inference costs by reusing previously generated responses for semantically similar requests. However, in existing approaches, myopic selection overlooks agreement and conflict among closely matched candidates, while conservative admission limits reuse by relying solely on the verification history of individual entries. In both cases, the evidence needed to make better decisions may already exist elsewhere in the cache.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Motivated by this observation, we introduce AstralCache, a semantic caching framework that shares evidence across entries at both stages.&lt;/li&gt;&lt;li&gt;Extensive experiments on seven text benchmarks show that AstralCache outperforms state-of-the-art semantic caches with both single- and multi-vector retrieval.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Yelp&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.25912</id>
+    <title>RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution</title>
+    <link href="https://arxiv.org/abs/2612.25912"/>
+    <updated>2026-12-17T07:44:00Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Long-context LLM inference is increasingly bottlenecked by key--value (KV) cache capacity and memory bandwidth, making sparse attention a promising approach for scalable execution.&lt;/p&gt;&lt;p&gt;Long-context LLM inference is increasingly bottlenecked by key--value (KV) cache capacity and memory bandwidth, making sparse attention a promising approach for scalable execution. RetroInfer addresses this challenge with a training-free, cluster-based sparse attention engine designed to maximize decoding throughput. It retrieves important KVs by vector search and estimates attention scores for the remaining clusters using their centroids to handle dynamic sparsity.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Building on it, we present RetroInferV2, which further improves accuracy and efficiency through algorithmic and systematic innovations.&lt;/li&gt;&lt;li&gt;First, we introduce second-order estimation, which analyzes the residual errors of the original first-order estimation through Taylor expansion and applies a second-order correction using diagonal cluster variance, without fetching additional tokens.&lt;/li&gt;&lt;li&gt;On the system side, we introduce GPU-centric fused execution, featuring a parallel GPU-side CLOCK kernel that accelerates cache management by up to 7.3x and enables full-path CUDA Graph capture, as well as a fused sparse attention kernel that reduces…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.23332</id>
     <title>Approximate Orthogonal Vectors and Diameter via Regularity Lemma</title>
@@ -403,26 +424,5 @@
     <link href="https://arxiv.org/abs/2612.00507"/>
     <updated>2026-12-02T23:20:47Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[T2] Findings of WSDM 2027&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Search, recommendation and RAG applications increasingly ask aggregate questions of semantically retrieved content, such as the average rating of reviews about battery life per category.&lt;/p&gt;&lt;p&gt;Search, recommendation and RAG applications increasingly ask aggregate questions of semantically retrieved content, such as the average rating of reviews about battery life per category. The standard pipeline answers them with one global top-k vector search followed by aggregation. We show that a single global ranked list is a poor plan for this query shape: it guarantees neither facet coverage nor bounded omitted weight.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We show that a single global ranked list is a poor plan for this query shape: it guarantees neither facet coverage nor bounded omitted weight.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Amazon Reviews, Each&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.02345</id>
-    <title>Geodesic Tensor Diffusion for Estimation of the Local Riemannian Metric in Machine Learning</title>
-    <link href="https://arxiv.org/abs/2612.02345"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on a curved…&lt;/p&gt;&lt;p&gt;Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on a curved, folded or non-uniformly sampled manifold. The object that tells us how to measure lengths and angles \emph{locally}, at each sample, is the Riemannian metric tensor. We present Geodesic Tensor Diffusion (GTD), a simple and scalable algorithm that estimates this tensor at every point of a dataset.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present Geodesic Tensor Diffusion (GTD), a simple and scalable algorithm that estimates this tensor at every point of a dataset.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7241938490</id>
-    <title>Construction of a self-learning system for oral and maxillofacial anatomy based on knowledge graph and human-machine interaction</title>
-    <link href="https://doaj.org/article/82b61199aa00485bbde6e652f082ccd4"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] DOAJ (DOAJ: Directory of Open Access Journals)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Objective To develop a self-learning system for oral and maxillofacial anatomy based on Knowledge Graph and Human-machine Interaction technologies.&lt;/p&gt;&lt;p&gt;Objective To develop a self-learning system for oral and maxillofacial anatomy based on Knowledge Graph and Human-machine Interaction technologies. Methods Using People's Medical Publishing House, 8th Edition: “Oral Anatomy and Physiology” as the original data source, the system employs a combination of technologies—including optical character recognition, automatic medical entity parsing, vector retrieval, and graph reasoning—to extract knowledge entities, model relationships, and construct knowledge graphs. Building upon this foundation, a human-machine interaction module powered by Large Language Models (LLMs) enables precise question-answering and knowledge navigation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Methods Using People's Medical Publishing House, 8th Edition: “Oral Anatomy and Physiology” as the original data source, the system employs a combination of technologies—including optical character recognition, automatic medical entity parsing, vector…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7241941558</id>
-    <title>Enhancing Healthcare Question Answering with Domain-Adaptive Large Language Models and Retrieval-Augmented Generation</title>
-    <link href="https://doi.org/10.5281/zenodo.24717625"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; In modern healthcare, it is crucial to obtain accurate and trustworthy medical information quickly.&lt;/p&gt;&lt;p&gt;In modern healthcare, it is crucial to obtain accurate and trustworthy medical information quickly. General-purpose language models can struggle in clinical settings because they may produce incorrect information, misuse medical terminology, or lack suitable safety checks. To address these limitations, this work presents a medical question-answering system that combines a biomedical language model with a retrieval-based knowledge source.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;General-purpose language models can struggle in clinical settings because they may produce incorrect information, misuse medical terminology, or lack suitable safety checks.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
