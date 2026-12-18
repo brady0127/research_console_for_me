@@ -4,7 +4,42 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-17T07:44:09Z</updated>
+  <updated>2026-12-18T07:09:05Z</updated>
+  <entry>
+    <id>arxiv:2612.28755</id>
+    <title>FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search</title>
+    <link href="https://arxiv.org/abs/2612.28755"/>
+    <updated>2026-12-18T07:09:01Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[T1] HPCA 2027&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is often limited by stateful candidate management.&lt;/p&gt;&lt;p&gt;GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is often limited by stateful candidate management. Generated candidates must claim query-local visited state, and promising candidates must update an ordered frontier that controls future expansion. These two paths introduce frequent serialization bottlenecks that conventional distance-centric GPU parallelism cannot solve.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present FlowShard, a CTA-local warp-sharded candidate-flow architecture that applies flow control before visited claiming and distributes the surviving work across independent state paths owned by warp shards and lanes.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; DBpedia&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.28824</id>
+    <title>How access assignments shape audits of protected vector search</title>
+    <link href="https://arxiv.org/abs/2612.28824"/>
+    <updated>2026-12-18T07:09:01Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; A growing difference between open and protected scores in a vector search audit can arise because access permissions become easier to predict from the original embeddings.&lt;/p&gt;&lt;p&gt;A growing difference between open and protected scores in a vector search audit can arise because access permissions become easier to predict from the original embeddings. We show how to diagnose this ambiguity. Within each index release, we use identical document pairs from different blocks to evaluate how well each cosine score predicts shared access.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We show how to diagnose this ambiguity.&lt;/li&gt;&lt;li&gt;Simultaneous bounds for pair sampling distinguish every endpoint change in the difference from zero, yet none of the first steps.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7252560411</id>
+    <title>Practiq: A Hybrid Retrieval-Augmented Generation Framework for Document-Grounded Learning, Answer Verification, and Automated Question Generation</title>
+    <link href="https://doi.org/10.5281/zenodo.25285432"/>
+    <updated>2026-12-18T07:09:01Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Practiq is a retrieval-augmented generation (RAG) platform designed to support document-grounded learning, interactive question answering, and automated assessment using educational PDF documents.&lt;/p&gt;&lt;p&gt;Practiq is a retrieval-augmented generation (RAG) platform designed to support document-grounded learning, interactive question answering, and automated assessment using educational PDF documents. This technical report presents the architecture and implementation of Practiq, combining semantic vector retrieval, BM25 lexical search, Reciprocal Rank Fusion (RRF), and cross-encoder reranking to identify contextually relevant passages within document and topic boundaries. The system incorporates structure-aware document processing, page-level source attribution, conversational context resolution, multi-document retrieval, and hierarchical summarization.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This technical report presents the architecture and implementation of Practiq, combining semantic vector retrieval, BM25 lexical search, Reciprocal Rank Fusion (RRF), and cross-encoder reranking to identify contextually relevant passages within document and…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7252582505</id>
+    <title>Evidence Before Answers Designing enterprise AI for legal work Retrieval-augmented generation, bounded AI agents and the engineering of verifiable decisions.</title>
+    <link href="https://doi.org/10.5281/zenodo.25268863"/>
+    <updated>2026-12-18T07:09:01Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Evidence Before Answers: Designing Enterprise AI for Legal Work examines how artificial intelligence can transform legal research, contract analysis, regulatory compliance, and enterprise decision-making while…&lt;/p&gt;&lt;p&gt;Evidence Before Answers: Designing Enterprise AI for Legal Work examines how artificial intelligence can transform legal research, contract analysis, regulatory compliance, and enterprise decision-making while maintaining accuracy, transparency, accountability, and human oversight. This technical white paper presents an evidence-first approach to enterprise artificial intelligence, integrating large language models (LLMs), retrieval-augmented generation (RAG), semantic search, vector databases, traditional information retrieval, and bounded AI agents to address critical challenges associated with AI hallucinations, incomplete evidence retrieval, contextual misinterpretation, and unreliable automated decisions. The research introduces a practical architectural framework for developing AI systems capable of retrieving authoritative information, identifying relationships between legal documents, recognizing contractual amendments, preserving information provenance, and generating responses that can be independently verified by legal professionals and decision-makers.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This technical white paper presents an evidence-first approach to enterprise artificial intelligence, integrating large language models (LLMs), retrieval-augmented generation (RAG), semantic search, vector databases, traditional information retrieval, and…&lt;/li&gt;&lt;li&gt;Through a reproducible, controlled experiment involving twelve synthetic legal queries, the paper demonstrates how bidirectional document relationships improved complete evidence retrieval from 41.7% to 75% under a fixed retrieval budget.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7252599806</id>
+    <title>D4.3 – RAG-enhanced Context-aware LLMs Development Report</title>
+    <link href="https://doi.org/10.5281/zenodo.25294452"/>
+    <updated>2026-12-18T07:09:01Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; This deliverable presents the design, implementation and initial evaluation of the Retrieval-Augmented Generation (RAG) pipeline within the HIVEMIND framework.&lt;/p&gt;&lt;p&gt;This deliverable presents the design, implementation and initial evaluation of the Retrieval-Augmented Generation (RAG) pipeline within the HIVEMIND framework. The pipeline is realised through the RAG Service and the Embedding Service, which together enable HIVEMIND agents to access domain-specific knowledge at inference time. The RAG Service provides a FastAPI-based interface for document ingestion, semantic search, keyword search, and hybrid retrieval over a Milvus vector database.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The pipeline is realised through the RAG Service and the Embedding Service, which together enable HIVEMIND agents to access domain-specific knowledge at inference time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.25910</id>
     <title>A Composable Graph Index for Hybrid Vector Search</title>
@@ -389,40 +424,5 @@
     <link href="https://doi.org/10.5281/zenodo.24749251"/>
     <updated>2026-12-04T02:31:04Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Institutions increasingly depend on digital records, yet academic, attendance, fee, hostel and library operations often remain distributed across independent tools.&lt;/p&gt;&lt;p&gt;Institutions increasingly depend on digital records, yet academic, attendance, fee, hostel and library operations often remain distributed across independent tools. This paper presents the design of a Smart Campus Management System that integrates nine administrative modules with a role-aware, retrieval-augmented generation (RAG) assistant powered by a large language model (LLM). The proposed three-tier web architecture combines a React/TypeScript interface, a Node.js/Hono REST service layer and PostgreSQL with pgvector for transactional and semantic data access.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This paper presents the design of a Smart Campus Management System that integrates nine administrative modules with a role-aware, retrieval-augmented generation (RAG) assistant powered by a large language model (LLM).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7242229608</id>
-    <title>What Shifts the Agreement of a Local Curator Model with an Intensive Care Physician: Four Sequential Experiments with Prompt Strictness, Guideline Retrieval, Reasoning and Scale Definitions</title>
-    <link href="https://doi.org/10.5281/zenodo.24757731"/>
-    <updated>2026-12-04T02:31:04Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Aim.&lt;/p&gt;&lt;p&gt;Aim. To test which of four sequential changes — the strictness of the system prompt, retrieval of clinical guideline fragments, reasoning before the answer, or rewriting the definitions of the scale — shifts the frequency of the verdict “inappropriate” in a curator model (a local large language model) and its agreement with me, an intensive care physician, in assessing the answers of a physician model. Material and methods.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To test which of four sequential changes — the strictness of the system prompt, retrieval of clinical guideline fragments, reasoning before the answer, or rewriting the definitions of the scale — shifts the frequency of the verdict “inappropriate” in a…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.02602</id>
-    <title>ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.02602"/>
-    <updated>2026-12-04T02:31:04Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Multi-vector models such as ColBERT represent queries and documents as sets of token vectors, scored by Chamfer similarity, and achieve excellent retrieval accuracy.&lt;/p&gt;&lt;p&gt;Multi-vector models such as ColBERT represent queries and documents as sets of token vectors, scored by Chamfer similarity, and achieve excellent retrieval accuracy. Multi-vector retrieval systems like PLAID and WARP rely on token-level inverted indexes (IVF). In single-vector search, by contrast, proximity graphs are the standard because they reach high recall while comparing far fewer candidates than IVF.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present ColPiPNN, a native multi-vector graph index.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; HotpotQA, Evaluation, Text, English ViDoRe&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.00247</id>
-    <title>Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search</title>
-    <link href="https://arxiv.org/abs/2612.00247"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Similarity search is a core database operation, and large-scale deployments rely on approximate nearest neighbor search (ANNS) methods from four main families: graph, quantization, hashing, and tree methods.&lt;/p&gt;&lt;p&gt;Similarity search is a core database operation, and large-scale deployments rely on approximate nearest neighbor search (ANNS) methods from four main families: graph, quantization, hashing, and tree methods. Each family offers distinct recall--search--construction trade-offs. Prior evaluations provide limited insight into how the results of different ANNS methods relate, or how stable they remain across datasets and parameter choices.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Furthermore, we demonstrate that shared vector storage substantially reduces storage overhead and improves query efficiency, with limited impact on construction time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Each, ID, OOD, SIFT&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.00706</id>
-    <title>SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.00706"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Multi-vector retrieval captures fine-grained query-document interactions through MaxSim scoring, but evaluating these interactions remains expensive even after a dense retriever narrows the corpus to a candidate set.&lt;/p&gt;&lt;p&gt;Multi-vector retrieval captures fine-grained query-document interactions through MaxSim scoring, but evaluating these interactions remains expensive even after a dense retriever narrows the corpus to a candidate set. We present SiftMax, a progressive MaxSim reranking framework that uses quantization bounds to prune uncompetitive candidates and selectively refine token-level similarities. SiftMax composes RaBitQ inner-product bounds into token-level maximum similarity bounds and document-level MaxSim bounds.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present SiftMax, a progressive MaxSim reranking framework that uses quantization bounds to prune uncompetitive candidates and selectively refine token-level similarities.&lt;/li&gt;&lt;li&gt;It first evaluates inexpensive 1-bit codes to filter candidates, then selectively accesses additional quantization bits for higher-precision scoring.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Writing, Quora&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.00507</id>
-    <title>Beyond Global Top-k: Certified Soft Aggregation over Semantic Facets</title>
-    <link href="https://arxiv.org/abs/2612.00507"/>
-    <updated>2026-12-02T23:20:47Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[T2] Findings of WSDM 2027&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Search, recommendation and RAG applications increasingly ask aggregate questions of semantically retrieved content, such as the average rating of reviews about battery life per category.&lt;/p&gt;&lt;p&gt;Search, recommendation and RAG applications increasingly ask aggregate questions of semantically retrieved content, such as the average rating of reviews about battery life per category. The standard pipeline answers them with one global top-k vector search followed by aggregation. We show that a single global ranked list is a poor plan for this query shape: it guarantees neither facet coverage nor bounded omitted weight.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We show that a single global ranked list is a poor plan for this query shape: it guarantees neither facet coverage nor bounded omitted weight.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Amazon Reviews, Each&lt;/p&gt;</content>
   </entry>
 </feed>
