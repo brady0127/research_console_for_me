@@ -4,7 +4,42 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-22T07:55:19Z</updated>
+  <updated>2026-12-23T07:48:47Z</updated>
+  <entry>
+    <id>arxiv:2612.36185</id>
+    <title>Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension</title>
+    <link href="https://arxiv.org/abs/2612.36185"/>
+    <updated>2026-12-23T07:48:15Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Personal on-device agents continuously accumulate embeddings that outgrow mobile DRAM, forcing approximate nearest neighbor search (ANNS) onto flash storage.&lt;/p&gt;&lt;p&gt;Personal on-device agents continuously accumulate embeddings that outgrow mobile DRAM, forcing approximate nearest neighbor search (ANNS) onto flash storage. Storage I/O dominates latency and exposes a fundamental tension between online adaptivity and flash efficiency: prior systems either lock reads to full vectors and static budgets, or use fine-grained pruning that fails to yield flash speedups. We observe that Matryoshka Representation Learning bridges this gap through progressive nested levels aligned with flash blocks.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present \textsc{MAD-ANNS}, an on-device ANNS engine co-designing prefix-guided progressive search, combining prefix-only navigation, calibrated cross-level early stopping and staged reranking, and decoupled residual refinement, with a flash-aligned runtime…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; C4&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.35915</id>
+    <title>The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation</title>
+    <link href="https://arxiv.org/abs/2612.35915"/>
+    <updated>2026-12-23T07:48:15Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; The ever-growing volumes of unstructured data, often associated with different modalities, necessitate efficient management of such data.&lt;/p&gt;&lt;p&gt;The ever-growing volumes of unstructured data, often associated with different modalities, necessitate efficient management of such data. Traditional relational databases are not well-suited for managing and querying multi-modal unstructured data. Advances in Large Language Model (LLM) have ushered in a new paradigm that enables natural language processing tasks on unstructured text.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;In this paper, we present a multi-faceted and systematic experimental evaluation of VLM supported multi-modal RAG search with two open-source vector-relational databases.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.37646</id>
+    <title>Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors</title>
+    <link href="https://arxiv.org/abs/2612.37646"/>
+    <updated>2026-12-23T07:48:15Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Vector database (VDB) benchmarks have not kept pace with the scale and complexity of modern retrieval workloads.&lt;/p&gt;&lt;p&gt;Vector database (VDB) benchmarks have not kept pace with the scale and complexity of modern retrieval workloads. Many lack filtered, sparse, or multi-vector retrieval; payloads and metadata; and ground-truth results for recall evaluation. Constructing more representative benchmarks, however, is challenging.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To address these needs, we present Supernova, an open-source toolkit for distributed embedding generation and scalable NN-search.&lt;/li&gt;&lt;li&gt;Using Supernova, we release three benchmarks, including Qdrant-FineWeb-10B (Q-FineWeb-10B), a 50+ TiB benchmark with 10 billion dense and 10 billion sparse vectors alongside FineWeb text and metadata.&lt;/li&gt;&lt;li&gt;Across dense, sparse, multi-vector, and filtered search, Supernova matches or exceeds existing baselines, outperforming FAISS's and cuVS's dense search by up to 2.17x and 3.65x, respectively.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ImageNet, PubMed, TiB, Mid-Training-85M&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.37231</id>
+    <title>HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search</title>
+    <link href="https://arxiv.org/abs/2612.37231"/>
+    <updated>2026-12-23T07:48:15Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Filtered vector search has become a fundamental capability in modern retrieval systems, as many applications need to combine semantic nearest-neighbor search with structured constraints.&lt;/p&gt;&lt;p&gt;Filtered vector search has become a fundamental capability in modern retrieval systems, as many applications need to combine semantic nearest-neighbor search with structured constraints. Applications such as online product search and RAG systems require vector indexes to serve metadata-filtered queries while incorporating incremental data. Existing hybrid indexes, however, cannot balance query performance and update throughput on such evolving workloads.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To address this challenge, we propose HIG, a dynamically updatable index that augments a two-level IVF hierarchy with portal centroid graph refinement, enabling cross-partition routing repair under a fixed probing budget without vector-level graph maintenance.&lt;/li&gt;&lt;li&gt;To quantify the query-update trade-off, we introduce the matched-recall Query-Update Geometric Mean (QUGM) as a unified metric for evaluating query-update efficiency.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ANN, For&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.34986</id>
+    <title>Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?</title>
+    <link href="https://arxiv.org/abs/2612.34986"/>
+    <updated>2026-12-23T07:48:15Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; The same conversational memory, unchanged, wins on one benchmark and loses on another.&lt;/p&gt;&lt;p&gt;The same conversational memory, unchanged, wins on one benchmark and loses on another. With a 2,000-token memory, plain vector search with dates is 11.1 points ahead of ICE, a memory we built, on LongMemEval, and ICE is 17.4 points ahead on six people's real chat histories; counting only the evidence each memory puts in the prompt, with no answering model and no judge, the sign flips the same way. We ask what makes a memory system win, its architecture or the benchmark, by taking one memory apart and one test apart: ICE has a switch for every part, and LSREP replays a conversation through a memory and asks each question again as the history grows, against keys that change when a fact does.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Across 19 histories, three public benchmarks, five memories and two answering-and-judging set-ups, in a pre-registered study with every revision dated, we find that (i) the sign is set mostly by whose words a question asks about: on the user's words ICE and…&lt;/li&gt;&lt;li&gt;We release the harness, the synthetic suite and the means to rebuild the six public histories.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.33343</id>
     <title>When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models</title>
@@ -389,40 +424,5 @@
     <link href="https://arxiv.org/abs/2612.07423"/>
     <updated>2026-12-07T10:29:26Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors.&lt;/p&gt;&lt;p&gt;Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device replication, in a 324 KB library.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings.&lt;/li&gt;&lt;li&gt;First, we document and quantify a pitfall in HNSW construction that mature libraries avoid but that is easy to introduce: when over-full neighbour lists are trimmed by distance alone, the long-range links kept by diversity-based selection are lost, and on…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.06699</id>
-    <title>Vector Joins in a GPU SQL Engine</title>
-    <link href="https://arxiv.org/abs/2612.06699"/>
-    <updated>2026-12-07T10:29:26Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Vectors are becoming a standard data type in databases.&lt;/p&gt;&lt;p&gt;Vectors are becoming a standard data type in databases. While database engines typically serve vector search as a lookup of one query vector or a small batch, a growing class of workloads require joining two columns of vectors within a query, such as semantic deduplication, entity resolution, and offline recommendation. We call this operation a vector join.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present a GPU-optimized vector join operator, its exact and approximate variants, and integrate it into Sirius, a GPU-native analytics engine.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; C4, MS MARCO-1M&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7242648786</id>
-    <title>Pre-registration: Fast, faithful, or both? BLAST services and embedding-based vector search for protein homology retrieval</title>
-    <link href="https://doi.org/10.5281/zenodo.24835493"/>
-    <updated>2026-12-06T09:26:18Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Pre-registration of a benchmark comparing BLAST web services (NCBI, EMBL-EBI, smarts.bio) with local BLAST+ and with embedding-based vector search.&lt;/p&gt;&lt;p&gt;Pre-registration of a benchmark comparing BLAST web services (NCBI, EMBL-EBI, smarts.bio) with local BLAST+ and with embedding-based vector search. The deposit fixes the hypotheses (H1–H3), decision rules, tolerances, harness code, query sets and seeded schedule before data collection begins. Pilot results and the SCOPe40 vector-anchor check are included.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The deposit fixes the hypotheses (H1–H3), decision rules, tolerances, harness code, query sets and seeded schedule before data collection begins.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7242614648</id>
-    <title>State-of-the-Art in Intelligent Document Processing, Layout Analysis, and Retrieval-Augmented Generation: A Literature Survey</title>
-    <link href="https://doi.org/10.5281/zenodo.24826464"/>
-    <updated>2026-12-06T09:26:18Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; This literature survey explores recent advancements in Intelligent Document Processing (IDP), document layout analysis, and Retrieval-Augmented Generation (RAG), focusing on their role in transforming unstructured and…&lt;/p&gt;&lt;p&gt;This literature survey explores recent advancements in Intelligent Document Processing (IDP), document layout analysis, and Retrieval-Augmented Generation (RAG), focusing on their role in transforming unstructured and semi-structured documents into meaningful, accessible, and contextually relevant information. It reviews key techniques in document understanding, information extraction, optical character recognition, semantic indexing, embedding-based retrieval, and context-aware language generation. The study examines how modern deep learning architectures, transformer-based models, and large language models contribute to improved document comprehension and information retrieval.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The study examines how modern deep learning architectures, transformer-based models, and large language models contribute to improved document comprehension and information retrieval.&lt;/li&gt;&lt;li&gt;Particular emphasis is placed on RAG frameworks that combine semantic search with generative models to produce contextually grounded responses, improve factual accuracy, and reduce hallucinations through source attribution.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.06162</id>
-    <title>E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search</title>
-    <link href="https://arxiv.org/abs/2612.06162"/>
-    <updated>2026-12-05T09:44:31Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Vector quantization is widely used in vector search systems to reduce storage and computation costs by encoding high-dimensional vectors into compact representations.&lt;/p&gt;&lt;p&gt;Vector quantization is widely used in vector search systems to reduce storage and computation costs by encoding high-dimensional vectors into compact representations. However, existing quantizers fail to simultaneously provide (1) training-free joint multi-dimensional codebooks, (2) high quantization similarity with strong optimality guarantees, (3) unbiased and FastScan-friendly distance estimation with tight error bounds, and (4) native sub-bit compression. In particular, they are mainly designed for high-accuracy vector quantization using multiple bits per dimension (bpd) and generally cannot operate below 1 bpd.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To address these limitations, we propose E8Q, a low-bit directional quantizer based on the roots of the E8 lattice that addresses all four aspects.&lt;/li&gt;&lt;li&gt;For theoretical guarantees, we prove that its expected quantization similarity reaches 0.825, the highest known for 1-bit quantizers and at least 95.26% of the global optimum.&lt;/li&gt;&lt;li&gt;Experiments show that E8Q can improve query throughput by up to 77.8% over the strongest baselines at 99.07% recall.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.05609</id>
-    <title>SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy</title>
-    <link href="https://arxiv.org/abs/2612.05609"/>
-    <updated>2026-12-05T09:44:31Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search.&lt;/p&gt;&lt;p&gt;Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search. Encryption protects data contents, yet access patterns exposed during index operations can still leak information about the underlying records. To mitigate this leakage, oblivious ANN indexes have been developed.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This motivates a relaxation that selectively releases index metadata to guide search toward promising candidates, which improves index efficiency under formal privacy guarantees.&lt;/li&gt;&lt;li&gt;We present SPHENE, an ANN index for server-side trusted execution environments (TEEs) that combines differentially private (DP) metadata releases with oblivious record processing, provably achieving differential obliviousness (DO) over TEE-internal and…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
