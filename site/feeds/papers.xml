@@ -4,7 +4,21 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-24T07:52:35Z</updated>
+  <updated>2026-12-25T08:08:38Z</updated>
+  <entry>
+    <id>arxiv:2612.40938</id>
+    <title>Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse</title>
+    <link href="https://arxiv.org/abs/2612.40938"/>
+    <updated>2026-12-25T08:03:28Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk.&lt;/p&gt;&lt;p&gt;DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing.&lt;/li&gt;&lt;li&gt;We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; At&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>arxiv:2612.40654</id>
+    <title>Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS</title>
+    <link href="https://arxiv.org/abs/2612.40654"/>
+    <updated>2026-12-25T08:03:28Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries.&lt;/p&gt;&lt;p&gt;Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate detection, and a production-evidence gate.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.38366</id>
     <title>PUCS MinHash: Product-Union Consistent Sampling for Product Jaccard Similarity Estimation</title>
@@ -410,19 +424,5 @@
     <link href="https://arxiv.org/abs/2612.09422"/>
     <updated>2026-12-08T12:20:03Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; The increasing accessibility of open educational resources (OER) has posed new obstacles for the efficient identification of pertinent learning materials due to the fragmented nature of digital repositories.&lt;/p&gt;&lt;p&gt;The increasing accessibility of open educational resources (OER) has posed new obstacles for the efficient identification of pertinent learning materials due to the fragmented nature of digital repositories. Based on a grant-supported research project at Towson University, this article presents EduRAG, a research-driven chatbot built on Retrieval-Augmented Generation (RAG), designed to enhance access to open textbooks and educational materials. Unlike standard generative models, this open textbook chatbot combines semantic retrieval with large language model (LLM) development to deliver contextually relevant, grounded responses to academic inquiries.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The findings demonstrate that this method significantly enhances the accessibility and discoverability of open textbooks via structured conversational engagement, providing a proof of concept of a scalable framework for intelligent educational assistants and…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.08984</id>
-    <title>Mathematically Guaranteed Multi-Property Inverse Molecular Design via Shared Representation and Mixed-Integer Linear Programming</title>
-    <link href="https://arxiv.org/abs/2612.08984"/>
-    <updated>2026-12-08T12:20:03Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Computational molecular design often requires candidate compounds to satisfy multiple molecular properties simultaneously, making multi-property inverse design an important but still under-explored problem.&lt;/p&gt;&lt;p&gt;Computational molecular design often requires candidate compounds to satisfy multiple molecular properties simultaneously, making multi-property inverse design an important but still under-explored problem. The few existing multi-property approaches are largely heuristic or generative and therefore do not provide mathematical guarantees of the optimality and exactness of the inferred compounds under the prescribed constraints and the learned model. In this work, we propose a framework for simultaneous multi-property inverse molecular design that exploits the shared structural information of multiple molecular properties.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;In this work, we propose a framework for simultaneous multi-property inverse molecular design that exploits the shared structural information of multiple molecular properties.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; QM9&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.08880</id>
-    <title>SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis</title>
-    <link href="https://arxiv.org/abs/2612.08880"/>
-    <updated>2026-12-08T12:20:03Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Multimodal Sentiment Analysis (MSA) demands sensitive discernment of subtle emotional expressions across linguistic, acoustic, and visual cues.&lt;/p&gt;&lt;p&gt;Multimodal Sentiment Analysis (MSA) demands sensitive discernment of subtle emotional expressions across linguistic, acoustic, and visual cues. While dense Artificial Neural Networks (ANNs) dominate MSA benchmarks, their steep computational overhead impedes deployment on energy-constrained edge devices. Spiking Neural Networks (SNNs) offer an event-driven paradigm, yet their affective computing applications remain largely confined to coarse discrete emotion classification.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To address this, we propose SMCF, a brain-inspired Spiking Multi-Compartment Fusion architecture within a hybrid spiking-dense framework.&lt;/li&gt;&lt;li&gt;Experiments on CMU-MOSI, CMU-MOSEI, and CH-SIMS show that SMCF achieves state-of-the-art fine-grained classification accuracy (50.45% Acc-7 on CMU-MOSI and 49.55% Acc-5 on CH-SIMS, with 5-seed averages of 49.48% and 47.48%) alongside competitive continuous…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; MSA, Sentiment Analysis&lt;/p&gt;</content>
   </entry>
 </feed>
