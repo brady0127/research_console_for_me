@@ -4,7 +4,14 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-25T08:08:38Z</updated>
+  <updated>2026-12-26T07:48:08Z</updated>
+  <entry>
+    <id>openalex:W7253971271</id>
+    <title>AutoOps: Self-Healing DevOps Infrastructure with Context-Aware AI Agents</title>
+    <link href="https://doi.org/10.5281/zenodo.25524524"/>
+    <updated>2026-12-26T07:48:02Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; While it is very convenient to deploy applications in containers, a site reliability engineer still has to be very time-consuming and resource-intensive when there is a failure in the application, to figure out what…&lt;/p&gt;&lt;p&gt;While it is very convenient to deploy applications in containers, a site reliability engineer still has to be very time-consuming and resource-intensive when there is a failure in the application, to figure out what went wrong in the containers. Long logs require a visual scan to find causes of error, determining the right action(s) for error resolution, and checking accuracy of skill systems are complicated and take human effort. In this paper, we present a new tool called AutoOps for infrastructure monitoring, that can help an organization to decrease the mean time to recovery (MTTR) of failed operations.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;In this paper, we present a new tool called AutoOps for infrastructure monitoring, that can help an organization to decrease the mean time to recovery (MTTR) of failed operations.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.40938</id>
     <title>Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse</title>
@@ -417,12 +424,5 @@
     <link href="https://arxiv.org/abs/2612.11517"/>
     <updated>2026-12-08T12:20:03Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs.&lt;/p&gt;&lt;p&gt;Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs. When an application coordinates separate vector, document, and graph stores, each retrieval stage crosses an API boundary and each store manages its own recovery and memory budget. We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Cohere Wikipedia, Hard-memory&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.09422</id>
-    <title>EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery</title>
-    <link href="https://arxiv.org/abs/2612.09422"/>
-    <updated>2026-12-08T12:20:03Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; The increasing accessibility of open educational resources (OER) has posed new obstacles for the efficient identification of pertinent learning materials due to the fragmented nature of digital repositories.&lt;/p&gt;&lt;p&gt;The increasing accessibility of open educational resources (OER) has posed new obstacles for the efficient identification of pertinent learning materials due to the fragmented nature of digital repositories. Based on a grant-supported research project at Towson University, this article presents EduRAG, a research-driven chatbot built on Retrieval-Augmented Generation (RAG), designed to enhance access to open textbooks and educational materials. Unlike standard generative models, this open textbook chatbot combines semantic retrieval with large language model (LLM) development to deliver contextually relevant, grounded responses to academic inquiries.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The findings demonstrate that this method significantly enhances the accessibility and discoverability of open textbooks via structured conversational engagement, providing a proof of concept of a scalable framework for intelligent educational assistants and…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
