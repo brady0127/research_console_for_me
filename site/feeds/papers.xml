@@ -4,7 +4,21 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-26T07:48:08Z</updated>
+  <updated>2026-12-27T07:44:52Z</updated>
+  <entry>
+    <id>openalex:W7214075457</id>
+    <title>ReFilter: Bridging Embeddings and LLM Filtering for Similar Mobile App Retrieval</title>
+    <link href="https://doi.org/10.1002/pra2.70007"/>
+    <updated>2026-12-27T07:44:47Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[T2] JASIST&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Retrieving similar mobile applications (apps) is essential for researchers, developers, and end‐users.&lt;/p&gt;&lt;p&gt;Retrieving similar mobile applications (apps) is essential for researchers, developers, and end‐users. Researchers use similarity detection to study app ecosystems and trends, developers for competitor analysis, and end‐users for focused app recommendations. Existing approaches rely on embedding‐based retrieval, which captures semantic similarity but fails to identify functionally similar apps.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To address this gap, we propose ReFilter, a hybrid framework that first Retrieves semantically related candidate apps using embeddings and then applies LLM‐based contextual Filtering to identify true functionally similar apps with higher precision.&lt;/li&gt;&lt;li&gt;By improving the relevance of app alternatives, ReFilter enables more accurate app comparisons and supports improved ecosystem understanding, competitor analysis, and recommendations.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7254804033</id>
+    <title>Vector Backend Latency and Agreement for Agent Memory Retrieval: Qdrant versus pgvector in a Production Baseline</title>
+    <link href="https://doi.org/10.5281/zenodo.25660230"/>
+    <updated>2026-12-27T07:44:47Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Production benchmark report and reproducibility data package.&lt;/p&gt;&lt;p&gt;Production benchmark report and reproducibility data package. A 2026-11-02 production baseline compared Qdrant and pgvector for top-5 agent memory retrieval on 768-dimensional embeddings. Reported results: over 80 adapter queries, Qdrant p50 14.3 ms / p95 89.0 ms; pgvector p50 296.2 ms / p95 310.8 ms; self-hit@5 1.0 for both; agreement@5 0.896.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A 2026-11-02 production baseline compared Qdrant and pgvector for top-5 agent memory retrieval on 768-dimensional embeddings.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Baseline Production&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>openalex:W7253971271</id>
     <title>AutoOps: Self-Healing DevOps Infrastructure with Context-Aware AI Agents</title>
@@ -410,19 +424,5 @@
     <link href="https://arxiv.org/abs/2612.13175"/>
     <updated>2026-12-09T13:34:44Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation.&lt;/p&gt;&lt;p&gt;Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. Trained with local learning rules, SNNs are well suited for online and on-chip learning, as they avoid the global error backpropagation and extensive memory access required by conventional artificial neural networks (ANNs) training. A recently proposed feedback-control optimizer (FCO) showed that SNNs trained with local feedback signals can reach competitive performance on classification tasks.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;In this work, we propose a two-stage pipeline: a recurrent SNN with adaptive neurons is pretrained offline with backpropagation through time (BPTT), and its readout is then adapted on chip with the feedback-control optimizer (FCO).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; MNIST, Heidelberg Digits&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.08964</id>
-    <title>TIGER: Traversal-Informed Graph Enhancement with Query-Adaptive Search for OOD Vector Queries</title>
-    <link href="https://arxiv.org/abs/2612.08964"/>
-    <updated>2026-12-08T12:20:03Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Graph-based approximate nearest-neighbor search (ANNS) suffers substantial performance degradation when query vectors are out-of-distribution (OOD) - from a distribution different from that of the base vectors - as…&lt;/p&gt;&lt;p&gt;Graph-based approximate nearest-neighbor search (ANNS) suffers substantial performance degradation when query vectors are out-of-distribution (OOD) - from a distribution different from that of the base vectors - as commonly occurs in cross-modal retrieval. Existing methods use historical queries to enhance graph indexes but rely primarily on structural criteria, overlooking actual graph traversal behavior and opportunities to optimize online search. We propose TIGER, a traversal-informed approach that exploits historical queries for both graph indexing and online search.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We propose TIGER, a traversal-informed approach that exploits historical queries for both graph indexing and online search.&lt;/li&gt;&lt;li&gt;Thus, we develop a traversal-guided connectivity enhancement technique that identifies and bridges easily reachable and difficult-to-reach nearest neighbors by replaying the search processes.&lt;/li&gt;&lt;li&gt;For online search, we introduce query-adaptive search-state initialization using the nearest neighbors of similar historical queries, together with a distance cutoff and a progress-based stopping rule to reduce unnecessary graph exploration.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; LAION&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.11517</id>
-    <title>TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering</title>
-    <link href="https://arxiv.org/abs/2612.11517"/>
-    <updated>2026-12-08T12:20:03Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs.&lt;/p&gt;&lt;p&gt;Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs. When an application coordinates separate vector, document, and graph stores, each retrieval stage crosses an API boundary and each store manages its own recovery and memory budget. We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Cohere Wikipedia, Hard-memory&lt;/p&gt;</content>
   </entry>
 </feed>
