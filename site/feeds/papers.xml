@@ -4,7 +4,14 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-29T08:51:09Z</updated>
+  <updated>2026-12-30T08:35:05Z</updated>
+  <entry>
+    <id>arxiv:2612.45247</id>
+    <title>Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG</title>
+    <link href="https://arxiv.org/abs/2612.45247"/>
+    <updated>2026-12-30T08:35:00Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it.&lt;/p&gt;&lt;p&gt;We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable backend, or to both, followed by a cross-check of the document's claim against the data. On a geoscience corpus, retrieval takes 7.33 ms on average and a complete answer 880 to 1,076 ms.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Running independent calls concurrently lowers median latency by 16 to 26% on cross-checks and from 1,064 to 718 ms on model-routed analytics questions, the latter at 17% more tokens when the local router runs first.&lt;/li&gt;&lt;li&gt;On 159 held-out questions written without access to the system, the router's precision is 86% (73-94) for its first version and 100% (90-100) for its second.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; Each&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>openalex:W7254896889</id>
     <title>Certified Exclusion Under Recording Uncertainty: The Corrected Ball Ceiling for Per-Document Vector Search (Madhava, correction of 2026-12-02)</title>
@@ -417,12 +424,5 @@
     <link href="https://doi.org/10.5281/zenodo.25005049"/>
     <updated>2026-12-10T15:57:01Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Personal documents including identity proofs,certificates, insurance, medical and financial reports andinvoices are nowadays stored in electronic format.&lt;/p&gt;&lt;p&gt;Personal documents including identity proofs,certificates, insurance, medical and financial reports andinvoices are nowadays stored in electronic format. No doubt,electronically stored documents are much more accessible. However, locating the correct document, extracting therelevant details and keeping individual pieces of personalinformation private and secure can still be a challengingprocess.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;No doubt,electronically stored documents are much more accessible.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7249647999</id>
-    <title>KAJIAN PEMODELAN DATA NON-RELATIONAL DAN POLYGLOT PERSISTENCE DALAM ARSITEKTUR ALUR DATA UNTUK PENGOPERASIAN SISTEM KECERDASAN BUATAN</title>
-    <link href="https://doi.org/10.5281/zenodo.24996019"/>
-    <updated>2026-12-10T15:57:01Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Pesatnya eksponensialitas volume, kecepatan, dan keberagaman data dalam ekosistem industri modern menuntut transformasi mendasar pada paradigma arsitektur penyimpanan data.&lt;/p&gt;&lt;p&gt;Pesatnya eksponensialitas volume, kecepatan, dan keberagaman data dalam ekosistem industri modern menuntut transformasi mendasar pada paradigma arsitektur penyimpanan data. Pendekatan basis data relasional konvensional (RDBMS) yang mengandalkan skema kaku (schema-on-write) kerap mengalami hambatan skalabilitas horisontal dan fleksibilitas struktur saat dihadapkan pada pemrosesan data semi-terstruktur maupun tak terstruktur berukuran terabita hingga petabita. Artikel ilmiah ini menyajikan kajian komprehensif mengenai evolusi pemodelan data (data modeling) dan implementasi Polyglot Persistence dalam arsitektur alur data (data pipeline) guna mendukung keandalan pengoperasian sistem Kecerdasan Buatan (Artificial Intelligence / AI) dan Pembelajaran Mesin (Machine Learning / ML).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Pendekatan basis data relasional konvensional (RDBMS) yang mengandalkan skema kaku (schema-on-write) kerap mengalami hambatan skalabilitas horisontal dan fleksibilitas struktur saat dihadapkan pada pemrosesan data semi-terstruktur maupun tak terstruktur…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
