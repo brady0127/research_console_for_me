@@ -1,6 +1,12 @@
 {
   "issues": [
     {
+      "id": "2026-12-31",
+      "generated_at": "2026-12-31T08:33:47Z",
+      "headline": "Research community digest, 2026-12-28 to 2026-12-31",
+      "item_count": 13
+    },
+    {
       "id": "2026-12-28",
       "generated_at": "2026-12-28T08:49:43Z",
       "headline": "Research community digest, 2026-12-25 to 2026-12-28",

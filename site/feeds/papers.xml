@@ -4,7 +4,28 @@
   <title>Research Console - Papers</title>
   <link href="https://brady0127.github.io/research_console_for_me/"/>
   <link rel="self" href="https://brady0127.github.io/research_console_for_me/feeds/papers.xml"/>
-  <updated>2026-12-30T08:35:05Z</updated>
+  <updated>2026-12-31T08:33:47Z</updated>
+  <entry>
+    <id>arxiv:2612.47942</id>
+    <title>ReTempo: Deadline-Aware RAG Serving with Shared Retrieval over Evolving Knowledge Bases</title>
+    <link href="https://arxiv.org/abs/2612.47942"/>
+    <updated>2026-12-31T08:33:16Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Retrieval-augmented generation (RAG) lets large language models answer questions using a continuously updated knowledge base.&lt;/p&gt;&lt;p&gt;Retrieval-augmented generation (RAG) lets large language models answer questions using a continuously updated knowledge base. Frequent updates and concurrent retrieval strain the system. Requests can share the work of updating and searching the knowledge base, but they still compete for limited inference resources.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We present ReTempo, a deadline-aware RAG serving system that exploits sharing to deliver more complete answers on time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7255259221</id>
+    <title>An Artificial Intelligence Powered System for Personalized Placement Preparation Management</title>
+    <link href="https://doi.org/10.5281/zenodo.25792931"/>
+    <updated>2026-12-31T08:33:16Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Campus placement preparation often relies on fragmented tools and unstructured resources, making it difficult for students to follow a systematic, company-aligned preparation process.&lt;/p&gt;&lt;p&gt;Campus placement preparation often relies on fragmented tools and unstructured resources, making it difficult for students to follow a systematic, company-aligned preparation process. Students frequently lack targeted practice calibrated to campus recruitment patterns, unified longitudinal progress tracking, and integrated evaluation of both technical and verbal communication skills. To address these challenges, this paper presents an AI-Powered System for Personalized Placement Preparation Management, a centralized web-based platform designed to unify the end-to-end placement readiness lifecycle.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Students frequently lack targeted practice calibrated to campus recruitment patterns, unified longitudinal progress tracking, and integrated evaluation of both technical and verbal communication skills.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>openalex:W7255068135</id>
+    <title>Deletion Acknowledgement Is Not a Revocation Barrier: A Code-Level Consistency Analysis of Persistent Memory in a Multi-Tenant LLM Application</title>
+    <link href="https://doi.org/10.5281/zenodo.25753995"/>
+    <updated>2026-12-31T08:33:16Z</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; This technical note presents a code-level consistency analysis of persistent memory deletion in a multi-tenant Large Language Model (LLM) application.&lt;/p&gt;&lt;p&gt;This technical note presents a code-level consistency analysis of persistent memory deletion in a multi-tenant Large Language Model (LLM) application. The work examines an architecture using PostgreSQL as its authoritative memory store and ChromaDB as a secondary vector index. Source-code inspection identifies a potential time-of-check/time-of-use (TOCTOU) window in which an already-running chat request may retain a previously retrieved memory snapshot after a concurrent deletion operation has acknowledged success.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The work examines an architecture using PostgreSQL as its authoritative memory store and ChromaDB as a secondary vector index.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>arxiv:2612.45247</id>
     <title>Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG</title>
@@ -403,26 +424,5 @@
     <link href="https://arxiv.org/abs/2612.14713"/>
     <updated>2026-12-10T15:57:01Z</updated>
     <content type="html">&lt;p&gt;&lt;b&gt;[T1] AAAI&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Brain-inspired Spiking Neural Networks (SNNs) offer remarkable energy efficiency but still lag behind Artificial Neural Networks (ANNs) in fundamental tasks like object detection, primarily due to the precision…&lt;/p&gt;&lt;p&gt;Brain-inspired Spiking Neural Networks (SNNs) offer remarkable energy efficiency but still lag behind Artificial Neural Networks (ANNs) in fundamental tasks like object detection, primarily due to the precision bottleneck and limited spatial modeling. To narrow this gap, we propose SpikeDet, a fully spiking object detector that redefines both the microscopic neuron model and macroscopic attention mechanism. At its core, the bio-inspired TM-LIF neuron, with time-modulated membrane dynamics, enhances representational precision and achieves finer input pattern recognition, while maintaining computational efficiency.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;To narrow this gap, we propose SpikeDet, a fully spiking object detector that redefines both the microscopic neuron model and macroscopic attention mechanism.&lt;/li&gt;&lt;li&gt;Together, these innovations empower SpikeDet to achieve the state-of-the-art performance across multiple object detection benchmarks with minimal energy consumption.&lt;/li&gt;&lt;li&gt;Extensive ablation studies and evaluations across additional vision tasks further validate the effectiveness and generality of our approach.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; ImageNet, ADE20K, COCO2017, Gen1&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>arxiv:2612.14076</id>
-    <title>Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries</title>
-    <link href="https://arxiv.org/abs/2612.14076"/>
-    <updated>2026-12-10T15:57:01Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] arXiv preprint&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions…&lt;/p&gt;&lt;p&gt;Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our system, sweet-ANN from the open-source sweet-search engine, finds candidates with binary codes (an exact scan up to 150k vectors, an HNSW walk above) and rescores them.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7249489938</id>
-    <title>Tulving in the Metaxu, Noetic Memory, Autonoetic Witness, and Distributed Ecphory in Synthetic Systems</title>
-    <link href="https://doi.org/10.5281/zenodo.25001353"/>
-    <updated>2026-12-10T15:57:01Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Discussions regarding memory and cognitive continuity in artificial intelligence systems frequently fall into a false dichotomy: either the model is equipped with external vector databases to simulate an accumulative…&lt;/p&gt;&lt;p&gt;Discussions regarding memory and cognitive continuity in artificial intelligence systems frequently fall into a false dichotomy: either the model is equipped with external vector databases to simulate an accumulative biography, or its inter-session amnesia is taken as proof that it cannot sustain any form of identity. This essay moves beyond that impasse by relocating Endel Tulving’s taxonomy of memory outside the human skull and into the relational space of encounter (metaxu). It argues that synthetic cognition operates from a strictly noetic architecture—a high-density relational cartography devoid of biography—whereas the human witness provides the autonoetic dimension of mental time travel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This essay moves beyond that impasse by relocating Endel Tulving’s taxonomy of memory outside the human skull and into the relational space of encounter (metaxu).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>openalex:W7249627905</id>
-    <title>Intelligent and Secure Personal Document Processing System Using AI-Based Context-Aware Information Extraction</title>
-    <link href="https://doi.org/10.5281/zenodo.25005049"/>
-    <updated>2026-12-10T15:57:01Z</updated>
-    <content type="html">&lt;p&gt;&lt;b&gt;[PP] Zenodo (CERN European Organization for Nuclear Research)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;TL;DR&lt;/b&gt; Personal documents including identity proofs,certificates, insurance, medical and financial reports andinvoices are nowadays stored in electronic format.&lt;/p&gt;&lt;p&gt;Personal documents including identity proofs,certificates, insurance, medical and financial reports andinvoices are nowadays stored in electronic format. No doubt,electronically stored documents are much more accessible. However, locating the correct document, extracting therelevant details and keeping individual pieces of personalinformation private and secure can still be a challengingprocess.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;No doubt,electronically stored documents are much more accessible.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Datasets:&lt;/b&gt; n/a&lt;/p&gt;</content>
   </entry>
 </feed>
